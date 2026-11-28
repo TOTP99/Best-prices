@@ -5,57 +5,99 @@
         "item": {
           "en": "Eggs"
         },
-        "price": "$5.99"
+        "price": "$4.99/ea"
       },
       {
         "item": {
-          "en": "Pork Chop"
+          "en": "Mushrooms"
         },
-        "price": "$1.88/lb"
-      },
-      {
-        "item": {
-          "en": "Rice Vermicelli"
-        },
-        "price": "$0.99",
+        "price": "$1.68",
         "featured": true
       },
       {
         "item": {
-          "en": "Coconut Milk"
+          "en": "Prosper Unity Chinese Dried Dates"
         },
-        "price": "$0.99/ea",
+        "price": "$8.99",
         "featured": true
       },
       {
         "item": {
-          "en": "Previously Moon Fish"
+          "en": "Brand S Essence Of Chicken"
         },
-        "price": "$1.99/lb"
+        "price": "$23.88"
       },
       {
         "item": {
-          "en": "Green Cabbage"
+          "en": "Pomelo"
         },
-        "price": "$1.00/ea"
+        "price": "$2.99/ea"
       },
       {
         "item": {
-          "en": "Chicken Wings"
+          "en": "Pineapple"
         },
-        "price": "$1.99/lb"
+        "price": "$2.99/ea"
       },
       {
         "item": {
-          "en": "Shrimp"
+          "en": "Merilin Bean Curd Crust"
+        },
+        "price": "$2.99"
+      },
+      {
+        "item": {
+          "en": "Want Want Rice Cracker"
+        },
+        "price": "$2.99"
+      },
+      {
+        "item": {
+          "en": "Huang Fei Hong Magic Chili"
+        },
+        "price": "$2.99"
+      },
+      {
+        "item": {
+          "en": "Hao Ren Jia Tom Yum Kung Soup Base Hot Spicy Pot Seasoning"
+        },
+        "price": "$2.99"
+      },
+      {
+        "item": {
+          "en": "Hao Ren Jia Hot Pot Condiment Series"
+        },
+        "price": "$2.99/ea"
+      },
+      {
+        "item": {
+          "en": "Chicken Drumsticks"
+        },
+        "price": "$1.59/lb"
+      },
+      {
+        "item": {
+          "en": "White Radish"
+        },
+        "price": "49¢/lb"
+      },
+      {
+        "item": {
+          "en": "Taro"
+        },
+        "price": "99¢/lb"
+      },
+      {
+        "item": {
+          "en": "Hao Ren Jia Spicy Hot Pot Soup Base"
         },
         "price": "$4.99/ea"
       },
       {
         "item": {
-          "en": "Loose Walnut"
+          "en": "Hot Kid Rice Crackers"
         },
-        "price": "$4.99/lb"
+        "price": "$6.99"
       },
       {
         "item": {
@@ -65,75 +107,21 @@
       },
       {
         "item": {
-          "en": "The Premium Taste Chinkiang Vinegar"
+          "en": "Light Soy Sauce"
         },
-        "price": "$1.68"
+        "price": "$2.99"
       },
       {
         "item": {
-          "en": "Shoo Loong Kan Hot Pot Soup Base Series"
-        },
-        "price": "$1.68"
-      },
-      {
-        "item": {
-          "en": "Yu Pin Yellow Rock Sugar"
-        },
-        "price": "$1.18/ea"
-      },
-      {
-        "item": {
-          "en": "Pork Large Intestine"
-        },
-        "price": "$2.99/lb"
-      },
-      {
-        "item": {
-          "en": "Koiz Cheese Scallops Crab Shells"
-        },
-        "price": "$7.99/ea"
-      },
-      {
-        "item": {
-          "en": "Merilin Glutinous Millet"
-        },
-        "price": "$4.99/ea"
-      },
-      {
-        "item": {
-          "en": "Corn"
-        },
-        "price": "$9.99"
-      },
-      {
-        "item": {
-          "en": "Ginger"
-        },
-        "price": "$1.88/ea"
-      },
-      {
-        "item": {
-          "en": "Water Chestnut"
-        },
-        "price": "$1.88"
-      },
-      {
-        "item": {
-          "en": "Pacific Gold Lychee In Syrup"
-        },
-        "price": "$1.88"
-      },
-      {
-        "item": {
-          "en": "Merilin Roasted Beans Series"
-        },
-        "price": "$2.59/ea"
-      },
-      {
-        "item": {
-          "en": "Carrots"
+          "en": "Winter Melon"
         },
         "price": "79¢/lb"
+      },
+      {
+        "item": {
+          "en": "Chinese Eggplant"
+        },
+        "price": "$1.99/lb"
       },
       {
         "item": {
@@ -143,163 +131,175 @@
       },
       {
         "item": {
-          "en": "Feng Mai Crackers"
+          "en": "Wang Zhi He Chives Sauce"
         },
         "price": "$1.99"
       },
       {
         "item": {
-          "en": "Fried Dace Salted Black Beans"
+          "en": "Luncheon Meat"
         },
         "price": "$1.99"
       },
       {
         "item": {
-          "en": "Pumpkin"
+          "en": "Loose Black Bean"
         },
-        "price": "$3.99/lb"
+        "price": "$1.99/lb"
       },
       {
         "item": {
-          "en": "Xiang Hui Black Sesame Powder"
+          "en": "Loose Red Bean"
+        },
+        "price": "$1.99/lb"
+      },
+      {
+        "item": {
+          "en": "Sun Fung Rice Cooking Wine"
         },
         "price": "$3.99"
       },
       {
         "item": {
-          "en": "Merilin White Fungus"
+          "en": "Sun Fung Cooking Wine"
         },
-        "price": "$3.99/ea"
+        "price": "$3.99"
       },
       {
         "item": {
-          "en": "Horlicks Original Hot Malty Goodness"
+          "en": "Koiz Assorted Candied Haws Skewers"
         },
-        "price": "$5.99/ea"
+        "price": "$5.99"
       },
       {
         "item": {
-          "en": "Loose Raw Cashew"
+          "en": "Sun Fung Konjac Knot"
         },
-        "price": "$5.99/lb"
+        "price": "$1.38"
       },
       {
         "item": {
-          "en": "Merilin Himalayan Pink Salt"
+          "en": "Bok Choy"
         },
-        "price": "$5.99/ea"
+        "price": "69¢/lb"
       },
       {
         "item": {
-          "en": "Chicken Broth"
-        },
-        "price": "$8.88"
-      },
-      {
-        "item": {
-          "en": "Grouper"
-        },
-        "price": "$8.99/lb"
-      },
-      {
-        "item": {
-          "en": "Neslte Milo Chocolate Malt Drink Mix"
-        },
-        "price": "$17.99/ea"
-      },
-      {
-        "item": {
-          "en": "Patchun Sweetened Vinegar Sauce"
-        },
-        "price": "$55.88"
-      },
-      {
-        "item": {
-          "en": "Greenmax Five Multi Grains"
-        },
-        "price": "$6.99"
-      },
-      {
-        "item": {
-          "en": "Shanghai Bok Choy"
+          "en": "Opo Squash"
         },
         "price": "99¢/lb"
       },
       {
         "item": {
-          "en": "Mustard Stem"
+          "en": "Baby Napa"
         },
         "price": "99¢/lb"
       },
       {
         "item": {
-          "en": "New Zealand Skin On Goat Belly"
+          "en": "Grass Carp Steak"
         },
-        "price": "$9.99/lb"
+        "price": "$4.99/lb"
       },
       {
         "item": {
-          "en": "Merilin Sesame Oil"
+          "en": "Sea Urchin"
         },
-        "price": "$4.99"
+        "price": "$25.00/ea"
       },
       {
         "item": {
-          "en": "Longkou Vermicelli"
-        },
-        "price": "$4.99"
-      },
-      {
-        "item": {
-          "en": "Seven Baskets Persimmons"
+          "en": "Koiz Wheat Gluten"
         },
         "price": "$4.99/ea"
       },
       {
         "item": {
-          "en": "Merilin Dried Black Fungus"
+          "en": "2% Milk"
         },
         "price": "$4.99"
       },
       {
         "item": {
-          "en": "Merilin Black Sesame Paste"
+          "en": "Corn"
         },
-        "price": "$4.99/ea"
+        "price": "$9.99"
       },
       {
         "item": {
-          "en": "Juice"
+          "en": "Bull Head Shallot Sauce Bbq Sauce"
         },
-        "price": "$4.28/ea"
+        "price": "$9.99"
       },
       {
         "item": {
-          "en": "Chestnuts"
+          "en": "Ve Tsin Gourmet Powder"
         },
-        "price": "$13.88"
+        "price": "$42.88"
       },
       {
         "item": {
-          "en": "Red Shallot"
+          "en": "Pork Belly"
         },
-        "price": "$1.49/lb"
+        "price": "$3.59/lb"
       },
       {
         "item": {
-          "en": "Honey Pomelo"
+          "en": "Pomfret"
         },
-        "price": "$2.99/ea"
+        "price": "$12.99/lb"
+      },
+      {
+        "item": {
+          "en": "China Maid Beancurd Sticks"
+        },
+        "price": "$2.88"
+      },
+      {
+        "item": {
+          "en": "One Tang Sliced Noodle"
+        },
+        "price": "$2.88"
       },
       {
         "item": {
           "en": "Schweppes Cream Soda"
         },
-        "price": "$2.99/ea"
+        "price": "$7.99"
       },
       {
         "item": {
-          "en": "Seafood Snakehead Fish Fillet"
+          "en": "Loose White Lotus Seeds"
+        },
+        "price": "$7.99/lb"
+      },
+      {
+        "item": {
+          "en": "Ginger"
+        },
+        "price": "$1.69/lb"
+      },
+      {
+        "item": {
+          "en": "Gai Lan"
+        },
+        "price": "$1.49/lb"
+      },
+      {
+        "item": {
+          "en": "Mustard"
+        },
+        "price": "$1.49/lb"
+      },
+      {
+        "item": {
+          "en": "Winter Date"
+        },
+        "price": "$2.99/lb"
+      },
+      {
+        "item": {
+          "en": "Great Wall Tianjin Preserved Vegetable"
         },
         "price": "$2.99/ea"
       }
@@ -1217,209 +1217,173 @@
     "baifu": [
       {
         "item": {
+          "en": "Grapes"
+        },
+        "price": "$1.68/lb"
+      },
+      {
+        "item": {
           "en": "Oranges"
         },
-        "price": "88¢/lb"
-      },
-      {
-        "item": {
-          "en": "Pork Chop"
-        },
-        "price": "$1.99/lb"
-      },
-      {
-        "item": {
-          "en": "Eggs"
-        },
-        "price": "$5.99/ea"
+        "price": "$1.29/lb"
       },
       {
         "item": {
           "en": "Salmon Fillet"
         },
-        "price": "$14.99/lb"
+        "price": "$10.99/lb"
       },
       {
         "item": {
-          "en": "Abalone"
+          "en": "Synear Glutinous Rice Balls"
+        },
+        "price": "$1.29/ea",
+        "featured": true
+      },
+      {
+        "item": {
+          "en": "Mizone Vitamin Drink"
         },
         "price": "$0.99/ea",
         "featured": true
       },
       {
         "item": {
-          "en": "Amoy Sauce Series"
+          "en": "Kang Shi Fu Seafood Flavour Soup Noodle"
         },
-        "price": "$1.99/ea",
-        "featured": true
+        "price": "$0.99/ea"
       },
       {
         "item": {
-          "en": "Genki Forest Sparkling Water"
+          "en": "Kabocha Squash"
         },
-        "price": "$0.69/ea"
+        "price": "39¢/lb"
       },
       {
         "item": {
-          "en": "Soy Sauce"
+          "en": "Korean Cabbage"
+        },
+        "price": "39¢/lb"
+      },
+      {
+        "item": {
+          "en": "Vifon Instant Brown Rice Noodles Crab Flavor"
         },
         "price": "$1.99/ea"
       },
       {
         "item": {
-          "en": "Canadian Non Gmo Soybeans"
+          "en": "Abalone"
         },
-        "price": "59¢/lb"
-      },
-      {
-        "item": {
-          "en": "Shanghai Bok Choy"
-        },
-        "price": "99¢/lb"
-      },
-      {
-        "item": {
-          "en": "Rice Crackers"
-        },
-        "price": "$1.99/ea"
-      },
-      {
-        "item": {
-          "en": "Instant Noodles"
-        },
-        "price": "$6.99/ea"
-      },
-      {
-        "item": {
-          "en": "Nappa"
-        },
-        "price": "69¢/lb"
-      },
-      {
-        "item": {
-          "en": "Carrots"
-        },
-        "price": "69¢/lb"
+        "price": "$4.99/ea"
       },
       {
         "item": {
           "en": "Japanese Style Roasted Eel"
         },
-        "price": "$5.99/ea"
+        "price": "$4.59/ea"
       },
       {
         "item": {
-          "en": "Winter Melon"
+          "en": "Shallots"
+        },
+        "price": "$1.39/ea"
+      },
+      {
+        "item": {
+          "en": "Chunsi Fuqing Noodles"
+        },
+        "price": "$0.99/ea"
+      },
+      {
+        "item": {
+          "en": "Seafood Mushroom"
+        },
+        "price": "$0.99/ea"
+      },
+      {
+        "item": {
+          "en": "Pears"
         },
         "price": "99¢/lb"
       },
       {
         "item": {
-          "en": "Frog Legs"
+          "en": "Handmade Vermicellis"
         },
-        "price": "$9.99/ea"
+        "price": "$3.99/ea"
       },
       {
         "item": {
-          "en": "Zucchini"
+          "en": "Rice Vermicelli"
         },
-        "price": "69¢/lb"
-      },
-      {
-        "item": {
-          "en": "Spinach"
-        },
-        "price": "$1.79/lb"
-      },
-      {
-        "item": {
-          "en": "Donggu Cooking Wine"
-        },
-        "price": "$2.99/ea"
-      },
-      {
-        "item": {
-          "en": "Fish Clices"
-        },
-        "price": "$5.99/ea"
+        "price": "$3.99/ea"
       },
       {
         "item": {
           "en": "Bok Choy"
         },
+        "price": "$1.18/lb"
+      },
+      {
+        "item": {
+          "en": "Mango"
+        },
+        "price": "$2.99/ea"
+      },
+      {
+        "item": {
+          "en": "Pumpkin"
+        },
+        "price": "$3.59/lb"
+      },
+      {
+        "item": {
+          "en": "Broccoli"
+        },
         "price": "$1.39/lb"
       },
       {
         "item": {
-          "en": "Great Lake Black Cod Tails"
+          "en": "Lettuce"
         },
-        "price": "$10.99/lb"
+        "price": "$1.39/lb"
       },
       {
         "item": {
-          "en": "Edamame"
+          "en": "Mushrooms"
         },
         "price": "$1.59/ea"
       },
       {
         "item": {
-          "en": "Apples"
+          "en": "Pickerel Fri Sat Sun Only"
         },
-        "price": "99¢/lb"
+        "price": "$3.99/lb"
       },
       {
         "item": {
-          "en": "Chicken Wings"
-        },
-        "price": "$1.29/lb"
-      },
-      {
-        "item": {
-          "en": "King Oyster Mushrooms"
-        },
-        "price": "$1.29/ea"
-      },
-      {
-        "item": {
-          "en": "Ginger"
-        },
-        "price": "$1.69/lb"
-      },
-      {
-        "item": {
-          "en": "Pork Intestine"
-        },
-        "price": "$1.99/lb"
-      },
-      {
-        "item": {
-          "en": "Bull Fish"
-        },
-        "price": "$1.99/lb"
-      },
-      {
-        "item": {
-          "en": "Seven Baskets Rice Flakes"
+          "en": "Sweet Preserved Mustard"
         },
         "price": "$1.99/ea"
       },
       {
         "item": {
-          "en": "Corn"
+          "en": "Bulk Raw Cashews"
+        },
+        "price": "$5.99/lb"
+      },
+      {
+        "item": {
+          "en": "Five Spice Dried Tofu Plain Tofu Puffs"
         },
         "price": "$1.99/ea"
       },
       {
         "item": {
-          "en": "Golden Coins Daced Fish In Black Bean Sauce"
+          "en": "Shrimp"
         },
-        "price": "$1.99/ea"
-      },
-      {
-        "item": {
-          "en": "Meal Of Emperor Xo Sauce Olive Vegetable Series"
-        },
-        "price": "$3.99/ea"
+        "price": "$19.99/lb"
       },
       {
         "item": {
@@ -1429,255 +1393,295 @@
       },
       {
         "item": {
-          "en": "A Choy"
+          "en": "Butter"
         },
-        "price": "$1.88/lb"
-      },
-      {
-        "item": {
-          "en": "Japanese Sweet Yam"
-        },
-        "price": "$1.79/lb"
-      },
-      {
-        "item": {
-          "en": "Mussels"
-        },
-        "price": "$8.99/ea"
-      },
-      {
-        "item": {
-          "en": "Onions"
-        },
-        "price": "$1.39/ea"
-      },
-      {
-        "item": {
-          "en": "Bulk Walnut"
-        },
-        "price": "$5.59/lb"
-      },
-      {
-        "item": {
-          "en": "Black Tiger Shrimp"
-        },
-        "price": "$19.99/ea"
-      },
-      {
-        "item": {
-          "en": "Butane Gas Pc"
-        },
-        "price": "$4.99/ea"
-      },
-      {
-        "item": {
-          "en": "Dragon Fruit"
-        },
-        "price": "$2.59/lb"
-      },
-      {
-        "item": {
-          "en": "Peanuts"
-        },
-        "price": "$1.89/lb"
+        "price": "$10.99/ea"
       },
       {
         "item": {
           "en": "Pork Loin"
         },
+        "price": "89¢/lb"
+      },
+      {
+        "item": {
+          "en": "Cauliflower"
+        },
+        "price": "$1.79/lb"
+      },
+      {
+        "item": {
+          "en": "Chinese Okra"
+        },
+        "price": "$1.79/lb"
+      },
+      {
+        "item": {
+          "en": "Seven Baskets Squid Tentacles"
+        },
+        "price": "$8.99/ea"
+      },
+      {
+        "item": {
+          "en": "Dumplings"
+        },
+        "price": "$8.99/ea"
+      },
+      {
+        "item": {
+          "en": "Coriander"
+        },
+        "price": "$1.39/ea"
+      },
+      {
+        "item": {
+          "en": "Fuzzy Squash"
+        },
+        "price": "$1.39/lb"
+      },
+      {
+        "item": {
+          "en": "Hsu Fu Chi Crispy Pastry"
+        },
+        "price": "$3.99/ea"
+      },
+      {
+        "item": {
+          "en": "Butane Gas"
+        },
+        "price": "$4.99/ea"
+      },
+      {
+        "item": {
+          "en": "Dried Bamboo Fungus"
+        },
+        "price": "$9.99/ea"
+      },
+      {
+        "item": {
+          "en": "Golden Pompano"
+        },
+        "price": "$3.59/lb"
+      },
+      {
+        "item": {
+          "en": "Golden Lion White Fungus"
+        },
+        "price": "$3.59/ea"
+      },
+      {
+        "item": {
+          "en": "Dahankou Hankow Style Noodles"
+        },
+        "price": "$7.99/ea"
+      },
+      {
+        "item": {
+          "en": "Gai Lan"
+        },
+        "price": "$1.39/lb"
+      },
+      {
+        "item": {
+          "en": "Mustard"
+        },
+        "price": "$1.39/lb"
+      },
+      {
+        "item": {
+          "en": "Lamb Tripe"
+        },
         "price": "$2.99/lb"
       },
       {
         "item": {
-          "en": "Squid Carved"
+          "en": "G L Clams"
         },
         "price": "$2.99/ea"
       },
       {
         "item": {
-          "en": "Date"
-        },
-        "price": "$2.99/lb"
-      },
-      {
-        "item": {
-          "en": "Organic Green Beans"
+          "en": "Xinzhu Vermicelli"
         },
         "price": "$2.99/ea"
       },
       {
         "item": {
-          "en": "Clam Meat"
+          "en": "Razor Clams"
         },
         "price": "$5.99/ea"
       },
       {
         "item": {
-          "en": "White Eel"
+          "en": "Osmanthus Clam"
         },
-        "price": "$11.99/lb"
+        "price": "$64.00/ea"
       }
     ]
   },
   "benchmarkPrices": {},
   "flyerPeriod": {
-    "guanye": "Nov 20-27",
+    "guanye": "Nov 27-Dec 4",
     "freshco": "Nov 26-Dec 2",
     "nofrills": "Nov 26-Dec 2",
     "foodbasics": "Nov 26-Dec 2",
-    "baifu": "Nov 20-27"
+    "baifu": "Nov 27-Dec 4"
   },
   "analysis": {
     "bestDeals": {
       "guanye": {
-        "en": "Carrots 79¢/lb & Rice Vermicelli $0.99",
-        "cn": "Carrots 79¢/lb & Rice Vermicelli $0.99"
+        "en": "Mushrooms $1.68 & Prosper Unity Chinese Dried Dates $8.99",
+        "cn": "蘑菇 $1.68 & 家和新疆灰枣 $8.99"
       },
       "baifu": {
-        "en": "Canadian Non Gmo Soybeans 59¢/lb & Genki Forest Sparkling Water $0.69/ea",
-        "cn": "Canadian Non Gmo Soybeans 59¢/lb & Genki Forest Sparkling Water $0.69/ea"
+        "en": "Synear Glutinous Rice Balls $1.29/ea & Mizone Vitamin Drink $0.99/ea",
+        "cn": "思念袋装汤圆系列 黑糖黑芝麻汤圆 $1.29/ea & 脉动维生素饮料 $0.99/ea"
       },
       "freshco": {
-        "en": "Compliments English Muffins Frontier Pita $1.00 (6pk) & Lavazza Nespresso Compatible Coffee Pods $4.99 (10pk)",
-        "cn": "Compliments English Muffins Frontier Pita $1.00 (6pk) & Lavazza Nespresso Compatible Coffee Pods $4.99 (10pk)"
+        "en": "Chubby $0.50 (250mL) & Grace Soup $0.89 (42-60g)",
+        "cn": "Chubby $0.50 (250mL) & Grace Soup $0.89 (42-60g)"
       },
       "foodbasics": {
         "en": "Flat Cabbage 99¢/lb & Green Cabbage 99¢/lb",
-        "cn": "Flat Cabbage 99¢/lb & 圆白菜 99¢/lb"
+        "cn": "Flat Cabbage 99¢/lb & Green Cabbage 99¢/lb"
       },
       "nofrills": {
         "en": "Green Cabbage 49¢/lb & Napa Taiwanese Cabbage 99¢/lb",
-        "cn": "圆白菜 49¢/lb & Napa Taiwanese Cabbage 99¢/lb"
+        "cn": "Green Cabbage 49¢/lb & Napa Taiwanese Cabbage 99¢/lb"
       }
     },
     "deepestDiscounts": [
       {
-        "store": "freshco",
+        "store": "baifu",
         "item": {
-          "en": "Compliments English Muffins Frontier Pita",
-          "cn": "Compliments English Muffins Frontier Pita"
+          "en": "Synear Glutinous Rice Balls",
+          "cn": "思念袋装汤圆系列 黑糖黑芝麻汤圆"
         },
-        "discountPct": 56
+        "discountPct": 68
       },
       {
-        "store": "freshco",
+        "store": "baifu",
         "item": {
-          "en": "Lavazza Nespresso Compatible Coffee Pods",
-          "cn": "Lavazza Nespresso Compatible Coffee Pods"
+          "en": "Mizone Vitamin Drink",
+          "cn": "脉动维生素饮料"
+        },
+        "discountPct": 67
+      },
+      {
+        "store": "baifu",
+        "item": {
+          "en": "Kang Shi Fu Seafood Flavour Soup Noodle",
+          "cn": "康师傅经典鲜虾鱼板桶面"
+        },
+        "discountPct": 62
+      },
+      {
+        "store": "baifu",
+        "item": {
+          "en": "Kabocha Squash",
+          "cn": "西人南瓜"
+        },
+        "discountPct": 61
+      },
+      {
+        "store": "baifu",
+        "item": {
+          "en": "Korean Cabbage",
+          "cn": "高丽菜"
+        },
+        "discountPct": 61
+      },
+      {
+        "store": "baifu",
+        "item": {
+          "en": "Vifon Instant Brown Rice Noodles Crab Flavor",
+          "cn": "味丰牌蟹味即食糙米河粉"
+        },
+        "discountPct": 60
+      },
+      {
+        "store": "baifu",
+        "item": {
+          "en": "Abalone",
+          "cn": "鲍鱼"
+        },
+        "discountPct": 55
+      },
+      {
+        "store": "baifu",
+        "item": {
+          "en": "Japanese Style Roasted Eel",
+          "cn": "日式烤鳗鱼"
+        },
+        "discountPct": 54
+      },
+      {
+        "store": "baifu",
+        "item": {
+          "en": "Shallots",
+          "cn": "红葱头"
+        },
+        "discountPct": 54
+      },
+      {
+        "store": "baifu",
+        "item": {
+          "en": "Chunsi Fuqing Noodles",
+          "cn": "春丝牌福清家乡面"
         },
         "discountPct": 50
-      },
-      {
-        "store": "freshco",
-        "item": {
-          "en": "2% Milk",
-          "cn": "2%牛奶"
-        },
-        "discountPct": 45
-      },
-      {
-        "store": "freshco",
-        "item": {
-          "en": "Chicken Wings",
-          "cn": "鸡翅"
-        },
-        "discountPct": 45
-      },
-      {
-        "store": "freshco",
-        "item": {
-          "en": "Powerade Peace Tea",
-          "cn": "Powerade Peace Tea"
-        },
-        "discountPct": 45
-      },
-      {
-        "store": "freshco",
-        "item": {
-          "en": "Bear Paws Viva Puffs Wagon Wheels",
-          "cn": "Bear Paws Viva Puffs Wagon Wheels"
-        },
-        "discountPct": 44
-      },
-      {
-        "store": "freshco",
-        "item": {
-          "en": "Ground Beef",
-          "cn": "免治牛肉"
-        },
-        "discountPct": 38
-      },
-      {
-        "store": "freshco",
-        "item": {
-          "en": "Kellogg S Cheez It Crackers Pringles Super Stacks",
-          "cn": "Kellogg S Cheez It Crackers Pringles Super Stacks"
-        },
-        "discountPct": 38
-      },
-      {
-        "store": "freshco",
-        "item": {
-          "en": "Nature Valley Granola Bars Betty Crocker Fruit Snacks Freshco Scene",
-          "cn": "Nature Valley Granola Bars Betty Crocker Fruit Snacks Freshco Scene"
-        },
-        "discountPct": 38
-      },
-      {
-        "store": "freshco",
-        "item": {
-          "en": "Grace Soup",
-          "cn": "Grace Soup"
-        },
-        "discountPct": 36
       }
     ],
     "categoryWinners": {
       "meat": {
-        "en": "Chicken Wings $1.29/lb (Sunfood)",
-        "cn": "Chicken Wings $1.29/lb（百福）"
+        "en": "Pork Loin 89¢/lb (Sunfood)",
+        "cn": "猪展肉 89¢/lb（百福）"
       },
       "seafood": {
-        "en": "Previously Moon Fish $1.99/lb (First Choice)",
-        "cn": "Previously Moon Fish $1.99/lb（冠业）"
+        "en": "Dog Fish $2.69/lb (Sunfood)",
+        "cn": "游水生鱼 $2.69/lb（百福）"
       },
       "produce": {
-        "en": "Green Cabbage 49¢/lb (No Frills)",
-        "cn": "圆白菜 49¢/lb（No Frills）"
+        "en": "White Radish 49¢/lb (First Choice)",
+        "cn": "白萝卜 49¢/lb（冠业）"
       },
       "staples": {
-        "en": "Rice Vermicelli $0.99 (First Choice)",
-        "cn": "Rice Vermicelli $0.99（冠业）"
+        "en": "Mizone Vitamin Drink $0.99/ea (Sunfood)",
+        "cn": "脉动维生素饮料 $0.99/ea（百福）"
       }
     },
     "cheapestStoreSummary": {
       "overallCheapestMeat": {
-        "en": "Sunfood — Chicken Wings $1.29/lb, Pork Chop $1.99/lb, Pork Intestine $1.99/lb",
-        "cn": "百福 — Chicken Wings $1.29/lb、Pork Chop $1.99/lb、Pork Intestine $1.99/lb"
+        "en": "Sunfood — Pork Loin 89¢/lb, Lamb Tripe $2.99/lb",
+        "cn": "百福 — 猪展肉 89¢/lb、羊肚 $2.99/lb"
       },
       "overallCheapestSeafood": {
-        "en": "First Choice — Previously Moon Fish $1.99/lb",
-        "cn": "冠业 — Previously Moon Fish $1.99/lb"
+        "en": "Sunfood — Dog Fish $2.69/lb, Golden Pompano $3.59/lb, Pickerel Fri Sat Sun Only $3.99/lb",
+        "cn": "百福 — 游水生鱼 $2.69/lb、福洋深海金鲳鱼 $3.59/lb、新鲜碧古 $3.99/lb"
       },
       "overallCheapestProduce": {
-        "en": "No Frills — Green Cabbage 49¢/lb, Napa Taiwanese Cabbage 99¢/lb, Acorn Buttercup Butternut Spaghetti Squash $1.49/lb",
-        "cn": "No Frills — 圆白菜 49¢/lb、Napa Taiwanese Cabbage 99¢/lb、Acorn Buttercup Butternut Spaghetti Squash $1.49/lb"
+        "en": "First Choice — White Radish 49¢/lb, Bok Choy 69¢/lb, Winter Melon 79¢/lb",
+        "cn": "冠业 — 白萝卜 49¢/lb、白菜 69¢/lb、冬瓜 79¢/lb"
       },
       "overallCheapestStaples": {
-        "en": "First Choice — Rice Vermicelli $0.99, Coconut Milk $0.99/ea, Yu Pin Yellow Rock Sugar $1.18/ea",
-        "cn": "冠业 — Rice Vermicelli $0.99、Coconut Milk $0.99/ea、Yu Pin Yellow Rock Sugar $1.18/ea"
+        "en": "Sunfood — Mizone Vitamin Drink $0.99/ea, Kang Shi Fu Seafood Flavour Soup Noodle $0.99/ea, Chunsi Fuqing Noodles $0.99/ea",
+        "cn": "百福 — 脉动维生素饮料 $0.99/ea、康师傅经典鲜虾鱼板桶面 $0.99/ea、春丝牌福清家乡面 $0.99/ea"
       }
     },
     "benchmarksComparison": {
       "grape": {
-        "en": "FreshCo $3.99/lb",
-        "cn": "FreshCo $3.99/lb"
+        "en": "Sunfood $1.68/lb",
+        "cn": "百福 $1.68/lb"
+      },
+      "orange": {
+        "en": "Sunfood $1.29/lb",
+        "cn": "百福 $1.29/lb"
       },
       "salmon": {
-        "en": "FreshCo $13.99/lb",
-        "cn": "FreshCo $13.99/lb"
+        "en": "Sunfood $10.99/lb",
+        "cn": "百福 $10.99/lb"
       }
     }
   },
-  "generatedAt": "2026-11-26"
+  "generatedAt": "2026-11-28"
 }
