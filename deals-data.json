@@ -417,15 +417,15 @@
       },
       {
         "item": {
-          "en": "Balocco Cookies"
-        },
-        "price": "$4.99 (700g)"
-      },
-      {
-        "item": {
           "en": "Excelsior Ground Coffee"
         },
         "price": "$4.99"
+      },
+      {
+        "item": {
+          "en": "Balocco Cookies"
+        },
+        "price": "$4.99 (700g)"
       },
       {
         "item": {
@@ -465,9 +465,9 @@
       },
       {
         "item": {
-          "en": "Mushrooms"
+          "en": "Ritter Sport Chocolate Bars"
         },
-        "price": "$3.99 (440g)"
+        "price": "$3.99 (100g)"
       },
       {
         "item": {
@@ -477,9 +477,9 @@
       },
       {
         "item": {
-          "en": "Ritter Sport Chocolate Bars"
+          "en": "Mushrooms"
         },
-        "price": "$3.99 (100g)"
+        "price": "$3.99 (440g)"
       },
       {
         "item": {
@@ -507,15 +507,15 @@
       },
       {
         "item": {
-          "en": "Vici Pancakes"
-        },
-        "price": "$5.99"
-      },
-      {
-        "item": {
           "en": "Roshen Chocolate Shooters"
         },
         "price": "$5.99 (150g)"
+      },
+      {
+        "item": {
+          "en": "Vici Pancakes"
+        },
+        "price": "$5.99"
       },
       {
         "item": {
@@ -591,7 +591,13 @@
       },
       {
         "item": {
-          "en": "Finn Crisp Thin Crispbread"
+          "en": "Cavendish Harvey Candy Drops"
+        },
+        "price": "$3.99"
+      },
+      {
+        "item": {
+          "en": "Lovar Winter Tea Assorted"
         },
         "price": "$3.99"
       },
@@ -600,12 +606,6 @@
           "en": "Konti Bonjour Dessert"
         },
         "price": "$3.99 (232g)"
-      },
-      {
-        "item": {
-          "en": "Lovar Winter Tea Assorted"
-        },
-        "price": "$3.99"
       }
     ],
     "nofrills": [
@@ -613,7 +613,14 @@
         "item": {
           "en": "Grapes"
         },
-        "price": "$3.99/lb"
+        "price": "$3.99/lb",
+        "featured": true
+      },
+      {
+        "item": {
+          "en": "Oranges"
+        },
+        "price": "$4.99 (3LB)"
       },
       {
         "item": {
@@ -623,28 +630,15 @@
       },
       {
         "item": {
-          "en": "Vegetable Oil"
-        },
-        "price": "$5.98 (3L, member)",
-        "featured": true
-      },
-      {
-        "item": {
-          "en": "Daikon Napa Taiwanese Cabbage"
-        },
-        "price": "99¢/lb"
-      },
-      {
-        "item": {
           "en": "Green Cabbage"
         },
         "price": "99¢/lb"
       },
       {
         "item": {
-          "en": "Acorn Buttercup Butternut Spaghetti Squash"
+          "en": "Daikon Napa Taiwanese Cabbage"
         },
-        "price": "$1.47/lb"
+        "price": "99¢/lb"
       },
       {
         "item": {
@@ -660,13 +654,13 @@
       },
       {
         "item": {
-          "en": "Ginger"
+          "en": "Shanghai Bok Choy"
         },
         "price": "$1.99/lb"
       },
       {
         "item": {
-          "en": "Shanghai Bok Choy"
+          "en": "Ginger"
         },
         "price": "$1.99/lb"
       },
@@ -702,15 +696,15 @@
       },
       {
         "item": {
-          "en": "Ham"
-        },
-        "price": "$3.50 (125g)"
-      },
-      {
-        "item": {
           "en": "Lean Ground Pork"
         },
         "price": "$3.50 (454g)"
+      },
+      {
+        "item": {
+          "en": "Ham"
+        },
+        "price": "$3.50 (125g)"
       },
       {
         "item": {
@@ -738,27 +732,21 @@
       },
       {
         "item": {
-          "en": "Lilydale Turkey Breakfast Sausages"
-        },
-        "price": "$4.99 (375g)"
-      },
-      {
-        "item": {
           "en": "Lemon"
         },
         "price": "$4.99 (2LB)"
       },
       {
         "item": {
-          "en": "Pork Belly"
+          "en": "Lilydale Turkey Breakfast Sausages"
         },
-        "price": "$5.48/lb"
+        "price": "$4.99 (375g)"
       },
       {
         "item": {
-          "en": "High Liner Family Fish"
+          "en": "Pork Belly"
         },
-        "price": "$5.66 (315-700g)"
+        "price": "$5.48/lb"
       },
       {
         "item": {
@@ -789,12 +777,6 @@
           "en": "Top Blade Beef Roast"
         },
         "price": "$9.99/lb"
-      },
-      {
-        "item": {
-          "en": "Boneless Beef Stew"
-        },
-        "price": "$11.99/lb"
       },
       {
         "item": {
@@ -870,9 +852,27 @@
       },
       {
         "item": {
+          "en": "Powerade Sport Drinks"
+        },
+        "price": "$1.25 (710mL)"
+      },
+      {
+        "item": {
+          "en": "Tina S Burrito"
+        },
+        "price": "$1.25 (113g)"
+      },
+      {
+        "item": {
           "en": "Allen S Fruit Cocktail"
         },
         "price": "$1.25 (1L)"
+      },
+      {
+        "item": {
+          "en": "No Name Broth"
+        },
+        "price": "$1.38 (900mL)"
       },
       {
         "item": {
@@ -882,21 +882,15 @@
       },
       {
         "item": {
-          "en": "Campbell S Broth"
+          "en": "Carl Buddig Sliced Meat"
         },
-        "price": "$1.50 (900mL)"
+        "price": "$1.49 (55g)"
       },
       {
         "item": {
-          "en": "No Name Pure White Vinegar"
+          "en": "Italpasta"
         },
-        "price": "$1.50 (4L)"
-      },
-      {
-        "item": {
-          "en": "Pc Soft Drinks"
-        },
-        "price": "$1.59 (2L)"
+        "price": "$1.50 (750g)"
       },
       {
         "item": {
@@ -909,6 +903,12 @@
           "en": "Raspberries"
         },
         "price": "$1.97 (6OZ)"
+      },
+      {
+        "item": {
+          "en": "Betty Crocker Frosting"
+        },
+        "price": "$1.99 (450g)"
       }
     ],
     "foodbasics": [
@@ -963,9 +963,9 @@
       },
       {
         "item": {
-          "en": "Pringles Potato Chips"
+          "en": "Selection Potato Chips"
         },
-        "price": "$2.49/ea"
+        "price": "$1.49/ea"
       },
       {
         "item": {
@@ -975,15 +975,9 @@
       },
       {
         "item": {
-          "en": "Heinz Canned Meal Pork Beans"
+          "en": "Chicken Wings"
         },
-        "price": "$3.00"
-      },
-      {
-        "item": {
-          "en": "Chicken Wieners"
-        },
-        "price": "$3.99/ea"
+        "price": "$3.99/lb"
       },
       {
         "item": {
@@ -993,9 +987,9 @@
       },
       {
         "item": {
-          "en": "Chicken Wings"
+          "en": "Chicken Breast"
         },
-        "price": "$3.99/lb"
+        "price": "$4.99/lb"
       },
       {
         "item": {
@@ -1008,12 +1002,6 @@
           "en": "Lemon"
         },
         "price": "$4.99/ea (3LB)"
-      },
-      {
-        "item": {
-          "en": "Chicken Breast"
-        },
-        "price": "$4.99/lb"
       },
       {
         "item": {
@@ -1032,6 +1020,12 @@
           "en": "Shrimp"
         },
         "price": "$5.99/ea"
+      },
+      {
+        "item": {
+          "en": "Christmas Greens"
+        },
+        "price": "$6.00/ea"
       },
       {
         "item": {
@@ -1083,7 +1077,7 @@
       },
       {
         "item": {
-          "en": "Irresistible Mini Quiche Tempura Pickle Chips Dijon Mustard Sausage Rolls"
+          "en": "Prime Raised Without Antibiotics Extra Lean Ground Chicken"
         },
         "price": "$6.99/ea"
       },
@@ -1101,13 +1095,13 @@
       },
       {
         "item": {
-          "en": "Yucca Wax Chayote"
+          "en": "Yucca Wax"
         },
-        "price": "99¢/ea"
+        "price": "99¢/lb"
       },
       {
         "item": {
-          "en": "Butter"
+          "en": "Podravka Bouillon Cubes Soup Envelope"
         },
         "price": "$1.29/ea"
       },
@@ -1119,15 +1113,15 @@
       },
       {
         "item": {
-          "en": "Cucumbers"
-        },
-        "price": "$1.49/ea"
-      },
-      {
-        "item": {
           "en": "Sweet Potatoes"
         },
         "price": "$1.49/lb"
+      },
+      {
+        "item": {
+          "en": "Cucumbers"
+        },
+        "price": "$1.49/ea"
       },
       {
         "item": {
@@ -1143,7 +1137,19 @@
       },
       {
         "item": {
+          "en": "Selection Life Smart Broth"
+        },
+        "price": "$1.77/ea"
+      },
+      {
+        "item": {
           "en": "Stove Top Stuffing Mix"
+        },
+        "price": "$1.79/ea"
+      },
+      {
+        "item": {
+          "en": "Kinder Surprise Bueno"
         },
         "price": "$1.79/ea"
       },
@@ -1161,7 +1167,19 @@
       },
       {
         "item": {
+          "en": "Selection Rice Snacks"
+        },
+        "price": "$1.99/ea"
+      },
+      {
+        "item": {
           "en": "2% Milk"
+        },
+        "price": "$1.99/ea"
+      },
+      {
+        "item": {
+          "en": "Campbell S Soup"
         },
         "price": "$1.99/ea"
       },
@@ -1173,15 +1191,15 @@
       },
       {
         "item": {
-          "en": "Classico Pasta Sauce"
+          "en": "Del Monte Nectar"
         },
-        "price": "$2.97/ea"
+        "price": "$2.25/ea"
       },
       {
         "item": {
-          "en": "Selection Coconut Selection Marshmallows"
+          "en": "Irresistible Snacks"
         },
-        "price": "$2.99/ea (200G)"
+        "price": "$2.49/ea"
       },
       {
         "item": {
@@ -1191,27 +1209,9 @@
       },
       {
         "item": {
-          "en": "Jj Wilk Pierogies"
+          "en": "Selection Coconut Selection Marshmallows"
         },
-        "price": "$2.99/ea"
-      },
-      {
-        "item": {
-          "en": "Carrots"
-        },
-        "price": "$2.99/ea"
-      },
-      {
-        "item": {
-          "en": "Coca-cola"
-        },
-        "price": "$2.99/ea"
-      },
-      {
-        "item": {
-          "en": "Annie S Noodle Meal"
-        },
-        "price": "$2.99/ea"
+        "price": "$2.99/ea (200G)"
       }
     ],
     "baifu": [
@@ -1546,8 +1546,8 @@
         "cn": "Maggi Noodles 49¢/ea & 圆白菜 99¢/lb"
       },
       "nofrills": {
-        "en": "Vegetable Oil $5.98 (3L, member) & Instant Noodles $0.37 (85g)",
-        "cn": "植物油 $5.98 (3L, member) & 方便面 $0.37 (85g)"
+        "en": "Instant Noodles $0.37 (85g) & Sweet Potatoes 97¢/lb",
+        "cn": "方便面 $0.37 (85g) & 红薯 97¢/lb"
       }
     },
     "deepestDiscounts": [
@@ -1600,14 +1600,6 @@
         "discountPct": 26
       },
       {
-        "store": "nofrills",
-        "item": {
-          "en": "Vegetable Oil",
-          "cn": "植物油"
-        },
-        "discountPct": 25
-      },
-      {
         "store": "freshco",
         "item": {
           "en": "Brio",
@@ -1630,6 +1622,14 @@
           "cn": "K Hne Barrel Sauerkraut Gourmet Selection Gherkins"
         },
         "discountPct": 25
+      },
+      {
+        "store": "freshco",
+        "item": {
+          "en": "Paese Mio Pesto",
+          "cn": "Paese Mio Pesto"
+        },
+        "discountPct": 24
       }
     ],
     "categoryWinners": {
@@ -1683,5 +1683,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-03"
+  "generatedAt": "2026-12-04"
 }
