@@ -351,6 +351,12 @@
       },
       {
         "item": {
+          "en": "Tre Stelle Feta Halloumi Grated Parmesan Brandt Kolbassa"
+        },
+        "price": "$5.00 (125-200g)"
+      },
+      {
+        "item": {
           "en": "Oliya Pure Sunflower Oil"
         },
         "price": "$4.49 (1L)"
@@ -387,9 +393,21 @@
       },
       {
         "item": {
+          "en": "Dare Breton Vinta Crackers Veggie Crisps Boulangerie Grissol Melba Toast Canap Baguettes"
+        },
+        "price": "$2.49 (173-225g)"
+      },
+      {
+        "item": {
           "en": "Juice"
         },
         "price": "$5.96 (2.25L)"
+      },
+      {
+        "item": {
+          "en": "Primo Pasta Sauce"
+        },
+        "price": "$1.99 (680mL)"
       },
       {
         "item": {
@@ -411,21 +429,15 @@
       },
       {
         "item": {
-          "en": "Boursin Cheese Assorted Varieties"
-        },
-        "price": "$5.00 (150g)"
-      },
-      {
-        "item": {
           "en": "Schneiders Breakfast Sandwiches Bites"
         },
         "price": "$5.00 (204-288g)"
       },
       {
         "item": {
-          "en": "Sealtest Cream"
+          "en": "Boursin Cheese Assorted Varieties"
         },
-        "price": "$2.99 (1L)"
+        "price": "$5.00 (150g)"
       },
       {
         "item": {
@@ -465,12 +477,6 @@
       },
       {
         "item": {
-          "en": "Dempster S Hamburger Hot Dog Buns Compliments Whole Grain Bread Hostess Snack Cakes"
-        },
-        "price": "$2.59 (8pk)"
-      },
-      {
-        "item": {
           "en": "Compliments Cranberry Cocktail"
         },
         "price": "$3.00 (1.89L)"
@@ -495,9 +501,9 @@
       },
       {
         "item": {
-          "en": "Healthy Choice Steamer"
+          "en": "Strub S Pickles Beets"
         },
-        "price": "$3.99 (268-301g)"
+        "price": "$3.99 (1L)"
       },
       {
         "item": {
@@ -507,9 +513,21 @@
       },
       {
         "item": {
-          "en": "Strub S Pickles Beets"
+          "en": "Healthy Choice Steamer"
         },
-        "price": "$3.99 (1L)"
+        "price": "$3.99 (268-301g)"
+      },
+      {
+        "item": {
+          "en": "Di Manno Croissants Balconi Mix Max"
+        },
+        "price": "$3.99 (300g)"
+      },
+      {
+        "item": {
+          "en": "Dandar S F Buckwheat"
+        },
+        "price": "$4.00 (900g)"
       },
       {
         "item": {
@@ -531,12 +549,6 @@
       },
       {
         "item": {
-          "en": "Peanuts"
-        },
-        "price": "$4.49 (700g)"
-      },
-      {
-        "item": {
           "en": "Butter"
         },
         "price": "$5.99 (454g)"
@@ -546,6 +558,12 @@
           "en": "Butterball Home Style Stuffing"
         },
         "price": "$6.00 (900g)"
+      },
+      {
+        "item": {
+          "en": "Silk Beverage Selected Varieties International Delight Coffee Whitener"
+        },
+        "price": "$4.49 (1.89L)"
       },
       {
         "item": {
@@ -573,6 +591,12 @@
       },
       {
         "item": {
+          "en": "Lay S Potato Chips Smartfood Tostitos"
+        },
+        "price": "$2.99 (177-235g)"
+      },
+      {
+        "item": {
           "en": "Armstrong Natural Cheese Slices"
         },
         "price": "$4.99 (220-240g)"
@@ -582,30 +606,6 @@
           "en": "Aurora Antipasto"
         },
         "price": "$4.99 (500mL)"
-      },
-      {
-        "item": {
-          "en": "Campbell S Broth"
-        },
-        "price": "$1.77 (900mL)"
-      },
-      {
-        "item": {
-          "en": "Cheetos Miss Vickie S Fritos"
-        },
-        "price": "$3.49 (170-285g)"
-      },
-      {
-        "item": {
-          "en": "Mr Goudas Rice"
-        },
-        "price": "$13.96 (8kg)"
-      },
-      {
-        "item": {
-          "en": "Gerolsteiner Carbonated Water"
-        },
-        "price": "$2.99 (750mL)"
       }
     ],
     "nofrills": [
@@ -629,15 +629,15 @@
       },
       {
         "item": {
-          "en": "Grapes"
+          "en": "Eggs"
         },
-        "price": "$3.99/lb"
+        "price": "$3.00"
       },
       {
         "item": {
-          "en": "Eggs"
+          "en": "Grapes"
         },
-        "price": "$4.99 (18PACK)"
+        "price": "$3.99/lb"
       },
       {
         "item": {
@@ -655,6 +655,12 @@
       },
       {
         "item": {
+          "en": "Dare Crackers Veggie Crisps"
+        },
+        "price": "$2.00 (135-225g, member)"
+      },
+      {
+        "item": {
           "en": "Green Cabbage"
         },
         "price": "47¢/lb"
@@ -667,13 +673,13 @@
       },
       {
         "item": {
-          "en": "Romaine Hearts"
+          "en": "Broccoli"
         },
         "price": "$2.47"
       },
       {
         "item": {
-          "en": "Broccoli"
+          "en": "Romaine Hearts"
         },
         "price": "$2.47"
       },
@@ -682,6 +688,12 @@
           "en": "Avocado"
         },
         "price": "$2.97 (340G)"
+      },
+      {
+        "item": {
+          "en": "Kettle Brand Potato Chips"
+        },
+        "price": "$3.00 (198g)"
       },
       {
         "item": {
@@ -763,24 +775,6 @@
       },
       {
         "item": {
-          "en": "Pc Blue Menu Ground Chicken"
-        },
-        "price": "$9.00 (454G)"
-      },
-      {
-        "item": {
-          "en": "Pc Mini Beef Wellington Bites"
-        },
-        "price": "$10.00 (288G)"
-      },
-      {
-        "item": {
-          "en": "Zabiha Halal Maple Lodge Farms Chicken Bologna"
-        },
-        "price": "$2.50 (375g)"
-      },
-      {
-        "item": {
           "en": "Ocean Pier Snow Crab Cheese Bites"
         },
         "price": "$4.00 (144G)"
@@ -805,9 +799,9 @@
       },
       {
         "item": {
-          "en": "Zabiha Halal Breaded Chicken Strips Nuggets Burgers Fries Popcorn Chicken"
+          "en": "Janes Boneless Chicken Bites Tenders Fillets Crispy Chicken Sandwich"
         },
-        "price": "$10.00 (908G)"
+        "price": "$11.99 (710-750g)"
       },
       {
         "item": {
@@ -832,6 +826,18 @@
           "en": "Rutabagas"
         },
         "price": "99¢/lb"
+      },
+      {
+        "item": {
+          "en": "Swiss Chalet Sauce Gravy"
+        },
+        "price": "$1.00 (284mL)"
+      },
+      {
+        "item": {
+          "en": "Peace Tea Brisk Iced Tea"
+        },
+        "price": "$1.25 (710ml)"
       },
       {
         "item": {
@@ -871,15 +877,15 @@
       },
       {
         "item": {
-          "en": "Tamam Chickpeas Red Kidney Beans"
+          "en": "Michelina S Dinner Entrees"
         },
-        "price": "$1.49 (796mL)"
+        "price": "$1.50 (128-284g)"
       },
       {
         "item": {
-          "en": "Methi Leaf"
+          "en": "Sardines"
         },
-        "price": "$1.49"
+        "price": "$1.50 (170g)"
       },
       {
         "item": {
@@ -904,12 +910,6 @@
           "en": "Raspberries"
         },
         "price": "$1.97 (6OZ)"
-      },
-      {
-        "item": {
-          "en": "Curly Italian Parsley"
-        },
-        "price": "$1.99"
       }
     ],
     "foodbasics": [
@@ -1595,6 +1595,14 @@
       {
         "store": "freshco",
         "item": {
+          "en": "Tre Stelle Feta Halloumi Grated Parmesan Brandt Kolbassa",
+          "cn": "Tre Stelle Feta Halloumi Grated Parmesan Brandt Kolbassa"
+        },
+        "discountPct": 41
+      },
+      {
+        "store": "freshco",
+        "item": {
           "en": "Oliya Pure Sunflower Oil",
           "cn": "Oliya Pure Sunflower Oil"
         },
@@ -1623,14 +1631,6 @@
           "cn": "Green Giant Vegetables Valley Selections Vegetables"
         },
         "discountPct": 38
-      },
-      {
-        "store": "freshco",
-        "item": {
-          "en": "Loacker Wafers Grona Puff Pastry",
-          "cn": "Loacker Wafers Grona Puff Pastry"
-        },
-        "discountPct": 37
       }
     ],
     "categoryWinners": {
@@ -1684,5 +1684,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-10"
+  "generatedAt": "2026-12-11"
 }
