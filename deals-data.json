@@ -307,47 +307,59 @@
     "freshco": [
       {
         "item": {
-          "en": "Tomatoes"
-        },
-        "price": "$5.00 (540-796mL)"
-      },
-      {
-        "item": {
           "en": "Oranges"
         },
-        "price": "$6.99 (145g)"
+        "price": "88¢/lb"
       },
       {
         "item": {
-          "en": "Eggs"
+          "en": "Schneiders Bacon"
         },
-        "price": "$7.99 (30pk, member)"
-      },
-      {
-        "item": {
-          "en": "Stove Top Stuffing"
-        },
-        "price": "$1.29 (120g)",
+        "price": "$3.99 (375g)",
         "featured": true
       },
       {
         "item": {
-          "en": "Fantino Mondello Deli Meats"
+          "en": "Piller S Deli Meats"
         },
-        "price": "$4.49 (100-200g)",
+        "price": "$2.99 (125-175g)",
         "featured": true
       },
       {
         "item": {
-          "en": "Swiss Chalet Sauces Franco American Gravy"
+          "en": "Dr Oetker Ristorante Casa Di Mama Pizza Giuseppe Deluxe Fingers"
         },
-        "price": "$1.29 (284mL)"
+        "price": "$3.47 (283-410g)"
       },
       {
         "item": {
-          "en": "Castello Blue Cheese Gorgonzola Tre Stelle Ricotta"
+          "en": "Butter"
         },
-        "price": "$5.00 (125-150g)"
+        "price": "$1.99 (400g)"
+      },
+      {
+        "item": {
+          "en": "Mccain Tast Ez"
+        },
+        "price": "$3.99 (311g)"
+      },
+      {
+        "item": {
+          "en": "Dempster S White Whole Wheat Bread Vachon Snack Cakes Hostess Craze Snack Cakes"
+        },
+        "price": "$2.99 (675g)"
+      },
+      {
+        "item": {
+          "en": "Pork Back Ribs"
+        },
+        "price": "$8.99 (600-650g)"
+      },
+      {
+        "item": {
+          "en": "Fruitopia Minute Maid Drinks"
+        },
+        "price": "$1.99 (1.75L)"
       },
       {
         "item": {
@@ -357,33 +369,15 @@
       },
       {
         "item": {
-          "en": "Green Giant Vegetables Valley Selections Vegetables"
+          "en": "Dempster S Hamburger Hot Dog Buns Sourdough English Muffins"
         },
-        "price": "$2.48 (750g)"
+        "price": "$2.59 (8pk)"
       },
       {
         "item": {
-          "en": "Lindt Excellence Chocolate Bars"
+          "en": "Kellogg S Town House Crackers"
         },
-        "price": "$4.99 (100g)"
-      },
-      {
-        "item": {
-          "en": "Dare Breton Vinta Crackers Veggie Crisps Boulangerie Grissol Melba Toast Canap Baguettes"
-        },
-        "price": "$2.49 (173-225g)"
-      },
-      {
-        "item": {
-          "en": "Juice"
-        },
-        "price": "$5.96 (2.25L)"
-      },
-      {
-        "item": {
-          "en": "Coca-cola"
-        },
-        "price": "$1.99 (2L)"
+        "price": "$2.49 (247-391g)"
       },
       {
         "item": {
@@ -393,75 +387,63 @@
       },
       {
         "item": {
-          "en": "Jordanka Water"
+          "en": "Tostitos Sunchips"
         },
-        "price": "$1.99 (1.5L)"
+        "price": "$2.99 (205-300g)"
       },
       {
         "item": {
-          "en": "Armstrong Cheese Bars Shreds"
+          "en": "Castello Danish Brie Camembert"
         },
-        "price": "$4.99 (400g)"
+        "price": "$3.99 (125g)"
       },
       {
         "item": {
-          "en": "Becel Margarine"
+          "en": "Quaker Crispy Minis Rice Cakes"
         },
-        "price": "$5.99 (800g)"
+        "price": "$2.25 (100g)"
       },
       {
         "item": {
-          "en": "Brandt Kolbassa Chubs Boursin Cheese Assorted Varieties"
+          "en": "Marcangelo Salami Charcuterie Genoa European"
         },
-        "price": "$5.00 (250g)"
+        "price": "$4.79 (85g)"
       },
       {
         "item": {
-          "en": "Sealtest Cream"
+          "en": "Piller S Pepperoni Snacks Minis Toppings Polish Sausage Kolbassa Assorted Varieties"
         },
-        "price": "$2.99 (1L)"
+        "price": "$5.49 (150-175g)"
       },
       {
         "item": {
-          "en": "Kraft Salad Dressing"
+          "en": "Natural Bakery Canadian Rye Bread"
         },
-        "price": "$2.99 (425mL)"
+        "price": "$2.79 (500g)"
       },
       {
         "item": {
-          "en": "Villaggio Bread"
+          "en": "Pepperidge Farm Goldfish Crackers Goldfish Grahams"
         },
-        "price": "$2.89 (550-675g)"
+        "price": "$2.49 (167-227g)"
       },
       {
         "item": {
-          "en": "Christie Cookies Selected Varieties Peak Freans Selected Varieties Triscuits"
+          "en": "Campbell S Ready To Serve Soup"
         },
-        "price": "$2.99 (224-303g)"
+        "price": "$2.49 (515mL)"
       },
       {
         "item": {
-          "en": "Compliments Deli Meats San Daniele Mortadella"
+          "en": "Taco Bell Taco Kits Creamy Sauce Pace Salsa"
         },
-        "price": "$3.49 (150-175g)"
+        "price": "$3.99 (260-420g)"
       },
       {
         "item": {
-          "en": "Compliments"
+          "en": "Panache Mini Profiteroles Eclairs Tiramisu Mousse"
         },
-        "price": "$5.00 (580-750g)"
-      },
-      {
-        "item": {
-          "en": "Kicking Horse Whole Bean Coffee"
-        },
-        "price": "$17.99 (454g)"
-      },
-      {
-        "item": {
-          "en": "Dempster S Tortillas Tia Rosa Dempster S Bagels Selected Varieties"
-        },
-        "price": "$2.89 (272-340g)"
+        "price": "$8.00 (400g)"
       },
       {
         "item": {
@@ -471,33 +453,9 @@
       },
       {
         "item": {
-          "en": "Balderson Fromage"
+          "en": "Del S Pastry Cinnamon Buns Danish Strudel"
         },
-        "price": "$7.00 (250-280g)"
-      },
-      {
-        "item": {
-          "en": "Compliments Whipped Topping"
-        },
-        "price": "$2.99 (1L)"
-      },
-      {
-        "item": {
-          "en": "Kellogg S Core Bars"
-        },
-        "price": "$2.99 (125-384g)"
-      },
-      {
-        "item": {
-          "en": "Peanuts"
-        },
-        "price": "$4.49 (700g)"
-      },
-      {
-        "item": {
-          "en": "Butter"
-        },
-        "price": "$5.99 (454g)"
+        "price": "$3.00 (330-400g)"
       },
       {
         "item": {
@@ -507,15 +465,9 @@
       },
       {
         "item": {
-          "en": "Silk Beverage Selected Varieties International Delight Coffee Whitener"
+          "en": "Maison Perrier Sparkling Water San Pellegrino Natural Sparkling Drink"
         },
-        "price": "$4.49 (1.89L)"
-      },
-      {
-        "item": {
-          "en": "Shrimp"
-        },
-        "price": "$6.00 (340g)"
+        "price": "$5.99 (8x330mL)"
       },
       {
         "item": {
@@ -525,33 +477,15 @@
       },
       {
         "item": {
-          "en": "Compliments Flour"
+          "en": "Christie Crispers Bits Bites"
         },
-        "price": "$3.00 (2.5kg)"
+        "price": "$2.49 (145g)"
       },
       {
         "item": {
-          "en": "Potatoes"
+          "en": "Bertolli Olive Oil"
         },
-        "price": "$2.25 (141-215g)"
-      },
-      {
-        "item": {
-          "en": "Mott S Clamato Garden Cocktail"
-        },
-        "price": "$3.99 (1.89L)"
-      },
-      {
-        "item": {
-          "en": "Nabob Ground Coffee Coffee Pods"
-        },
-        "price": "$18.99 (915-930g)"
-      },
-      {
-        "item": {
-          "en": "Ocean Spray Cranberry Sauce"
-        },
-        "price": "$2.29 (348mL)"
+        "price": "$13.00 (750mL)"
       },
       {
         "item": {
@@ -561,9 +495,9 @@
       },
       {
         "item": {
-          "en": "Armstrong Natural Cheese Slices"
+          "en": "Takis"
         },
-        "price": "$4.99 (220-240g)"
+        "price": "$3.29 (190-280g)"
       },
       {
         "item": {
@@ -573,90 +507,175 @@
       },
       {
         "item": {
-          "en": "Monsieur Gustav Gouda Jarlsberg Frico Cheese Slices"
-        },
-        "price": "$4.99 (170g)"
-      },
-      {
-        "item": {
           "en": "Chicken Wings"
         },
         "price": "$10.00 (800g)"
       },
       {
         "item": {
-          "en": "Campbell S Broth"
+          "en": "Tre Stelle Mozzarella Parmesan Shreds Bocconcini"
         },
-        "price": "$1.77 (900mL)"
+        "price": "$5.00 (170-200g)"
       },
       {
         "item": {
-          "en": "Fontaine Sant Hummus"
+          "en": "Heineken Non Alcoholic Beer Blue Moon Non Alcoholic Beer Athletic Brewing Co Non Alcoholic Beer"
         },
-        "price": "$3.49 (227-260g)"
+        "price": "$10.00 (6x330mL)"
       },
       {
         "item": {
-          "en": "Christie Crackers Selected Varieties"
+          "en": "Silk Coffee Creamer"
         },
-        "price": "$2.99 (180g)"
+        "price": "$4.49 (890mL)"
       },
       {
         "item": {
-          "en": "Fletcher S Pork Cottage Roll Cured"
+          "en": "General Mills Family Size Cereal"
         },
-        "price": "$3.99/lb"
+        "price": "$5.47 (526-778g)"
+      },
+      {
+        "item": {
+          "en": "Doritos Ruffles"
+        },
+        "price": "$7.50 (210-280g)"
+      },
+      {
+        "item": {
+          "en": "Habitant Soup"
+        },
+        "price": "$2.99"
+      },
+      {
+        "item": {
+          "en": "Panjimi Naan Naan Minis"
+        },
+        "price": "$3.99 (500-600g)"
+      },
+      {
+        "item": {
+          "en": "S F Cream Crackers Three Crown Tea"
+        },
+        "price": "$1.99 (200g)"
+      },
+      {
+        "item": {
+          "en": "Potatoes"
+        },
+        "price": "$3.99 (454-650g)"
+      },
+      {
+        "item": {
+          "en": "Konti Bonjour Dessert"
+        },
+        "price": "$3.99 (232g)"
+      },
+      {
+        "item": {
+          "en": "Krinos Fillo Twisters"
+        },
+        "price": "$7.99 (1kg)"
+      },
+      {
+        "item": {
+          "en": "Compliments Lasagna Macaroni Cheese Cannelloni"
+        },
+        "price": "$8.00 (1kg)"
+      },
+      {
+        "item": {
+          "en": "Tre Stelle Feta Lactose Free Cheese"
+        },
+        "price": "$16.99 (850g)"
+      },
+      {
+        "item": {
+          "en": "Black Diamond Slices"
+        },
+        "price": "$3.49 (410g)"
+      },
+      {
+        "item": {
+          "en": "La Cocina Tortilla Chips"
+        },
+        "price": "$3.29 (400g)"
+      },
+      {
+        "item": {
+          "en": "Yogurt"
+        },
+        "price": "$4.94 (1.5L)"
       }
     ],
     "nofrills": [
       {
         "item": {
-          "en": "Salmon Fillet"
+          "en": "Eggs"
         },
-        "price": "$8.88/lb"
+        "price": "$6.98 (member)"
       },
       {
         "item": {
           "en": "Grapes"
         },
-        "price": "$1.99"
+        "price": "$3.99/lb"
       },
       {
         "item": {
-          "en": "Eggs"
+          "en": "Goldfish Crackers"
         },
-        "price": "$6.50 (12PACK)"
-      },
-      {
-        "item": {
-          "en": "Olymel Smart Natural Deli Sliced Meat"
-        },
-        "price": "$4.00 (150g, member)",
+        "price": "$2.00 (167-227G, member)",
         "featured": true
       },
       {
         "item": {
-          "en": "Green Cabbage"
+          "en": "Ground Beef"
         },
-        "price": "49¢/lb"
+        "price": "$8.88 (2x450g, member)",
+        "featured": true
       },
       {
         "item": {
-          "en": "Napa Taiwanese Cabbage"
+          "en": "Jasmine Rice"
         },
-        "price": "99¢/lb"
+        "price": "$12.88 (8KG, member)"
       },
       {
         "item": {
-          "en": "Whole Pork Picnic"
+          "en": "Chicken Broth"
         },
-        "price": "$1.99/lb"
+        "price": "$0.88 (412ML)"
       },
       {
         "item": {
-          "en": "Ginger"
+          "en": "Mango"
         },
-        "price": "$1.99/lb"
+        "price": "$0.97"
+      },
+      {
+        "item": {
+          "en": "Tuna"
+        },
+        "price": "$1.50 (170g)"
+      },
+      {
+        "item": {
+          "en": "Shanghai Bok Choy"
+        },
+        "price": "$1.98/lb"
+      },
+      {
+        "item": {
+          "en": "Pomelo"
+        },
+        "price": "$2.48"
+      },
+      {
+        "item": {
+          "en": "Pineapple"
+        },
+        "price": "$2.49"
       },
       {
         "item": {
@@ -666,57 +685,45 @@
       },
       {
         "item": {
-          "en": "Chicken Wieners"
+          "en": "Ginger"
         },
-        "price": "$2.50 (450g)"
+        "price": "$2.49/lb"
       },
       {
         "item": {
           "en": "Pringles Party Stack Potato Chips"
         },
-        "price": "$2.50 (188g)"
+        "price": "$2.50 (188G)"
       },
       {
         "item": {
-          "en": "Corn"
+          "en": "Lay S Potato Chips"
         },
-        "price": "$2.79 (454g)"
-      },
-      {
-        "item": {
-          "en": "Pomelo"
-        },
-        "price": "$2.99"
-      },
-      {
-        "item": {
-          "en": "Pc Potato Chips"
-        },
-        "price": "$3.00 (200G)"
-      },
-      {
-        "item": {
-          "en": "Tuna"
-        },
-        "price": "$3.78 (227g)"
-      },
-      {
-        "item": {
-          "en": "Duck"
-        },
-        "price": "$3.88/lb"
+        "price": "$2.75 (177-235g)"
       },
       {
         "item": {
           "en": "Avocado"
         },
-        "price": "$3.99"
+        "price": "$2.97"
+      },
+      {
+        "item": {
+          "en": "Ruffles Potato Chips Cheetos Snacks"
+        },
+        "price": "$3.00 (180-220G)"
+      },
+      {
+        "item": {
+          "en": "Chicken Wings"
+        },
+        "price": "$3.49/lb"
       },
       {
         "item": {
           "en": "Romaine Hearts"
         },
-        "price": "$3.99 (3LB)"
+        "price": "$3.99"
       },
       {
         "item": {
@@ -726,39 +733,27 @@
       },
       {
         "item": {
-          "en": "Basa Fillets"
+          "en": "Pork Belly"
         },
-        "price": "$4.50 (400g)"
+        "price": "$4.88/lb"
       },
       {
         "item": {
-          "en": "Red Pepper"
+          "en": "Green Pepper"
         },
         "price": "$4.99"
       },
       {
         "item": {
-          "en": "Lemon"
+          "en": "Bass Nuts"
         },
-        "price": "$4.99 (2lb)"
+        "price": "$5.50 (415-600G)"
       },
       {
         "item": {
-          "en": "Kiwi"
+          "en": "Ham"
         },
-        "price": "$4.99/lb"
-      },
-      {
-        "item": {
-          "en": "Pork Belly"
-        },
-        "price": "$5.48/lb"
-      },
-      {
-        "item": {
-          "en": "Shrimp"
-        },
-        "price": "$6.50 (300g)"
+        "price": "$6.99/lb"
       },
       {
         "item": {
@@ -768,147 +763,153 @@
       },
       {
         "item": {
-          "en": "Knorr Chicken Bouillon"
+          "en": "Tilapia"
         },
-        "price": "$8.88 (1kg)"
+        "price": "$7.50 (400G)"
       },
       {
         "item": {
-          "en": "Beef Rib Finger Meat"
+          "en": "Basa Steaks"
         },
-        "price": "$8.88/lb"
+        "price": "$8.00 (1KG)"
       },
       {
         "item": {
-          "en": "Ground Beef"
+          "en": "Beef Finger Meat"
         },
-        "price": "$8.99/lb"
+        "price": "$10.88/lb"
       },
       {
         "item": {
-          "en": "Ham"
+          "en": "Shrimp"
         },
-        "price": "$9.00 (700g)"
+        "price": "$11.00 (340G)"
       },
       {
         "item": {
-          "en": "Pc Mini Beef Wellington Bites"
+          "en": "Lamb Shoulder"
         },
-        "price": "$10.00 (288G)"
+        "price": "$12.49/lb"
       },
       {
         "item": {
-          "en": "Chicken Breast"
+          "en": "Beef Stir-fry Strips"
         },
-        "price": "$10.00 (600g)"
+        "price": "$13.00/lb"
       },
       {
         "item": {
-          "en": "Seaquest Cod Haddock Fillets"
+          "en": "No Name Thin Crust Pizza Garlic Fingers"
         },
-        "price": "$10.49 (400g)"
-      },
-      {
-        "item": {
-          "en": "Rainbow Trout Fillet"
-        },
-        "price": "$12.00 (300g)"
-      },
-      {
-        "item": {
-          "en": "Sufra Halal Boneless Stewing Beef"
-        },
-        "price": "$13.88"
-      },
-      {
-        "item": {
-          "en": "Marcangelo Chicken Roast"
-        },
-        "price": "$14.00 (600g)"
-      },
-      {
-        "item": {
-          "en": "Humpty Dumpty Snacks Old Dutch Potato Chips Tortilla Chips"
-        },
-        "price": "$3.50 (250-290g)"
+        "price": "$3.50 (295-411G)"
       },
       {
         "item": {
           "en": "Ocean Pier Snow Crab Cheese Bites"
         },
-        "price": "$4.00 (144g)"
+        "price": "$4.00 (144G)"
       },
       {
         "item": {
-          "en": "New Zealand Short Cut Lamb Leg"
+          "en": "Miss Vickie S Kettle Cooked Potato Chips"
         },
-        "price": "$5.44/lb"
+        "price": "$4.29 (200G)"
       },
       {
         "item": {
-          "en": "Maple Lodge Farms Ultimate Dinner Breakfast Chicken Sausages"
+          "en": "Maple Lodge Farms Ultimate Dinner Beaned Up Chicken Sausages"
         },
-        "price": "$5.49 (500g)"
+        "price": "$5.49 (500G)"
       },
       {
         "item": {
-          "en": "Watson Ridge Chicken Strips Gabby S Dollhouse Nuggets Ta Aam Halal Chicken Nuggets"
+          "en": "Janes Pub Style Breaded Chicken Nuggets Strips Burgers Fries Popcorn"
         },
-        "price": "$6.00 (800g)"
+        "price": "$5.99 (700G)"
       },
       {
         "item": {
-          "en": "Schneiders Schnitzel Dip Prime Chicken Meatballs"
+          "en": "Watson Ridge Chicken Strips Gabby S Dollhouse Chicken Nuggets Ta Aam Halal Chicken Nuggets"
         },
-        "price": "$10.00 (450g)"
+        "price": "$6.00 (800G)"
+      },
+      {
+        "item": {
+          "en": "Mastro Genoa Salami Pc Feta Pc Double Cream Brie Bella Casara Burrata Chicken Strips Bites"
+        },
+        "price": "$10.00 (600G)"
+      },
+      {
+        "item": {
+          "en": "High Liner Pan Sear Selects Signature Cuts Fish Fillets"
+        },
+        "price": "$11.00 (425-540g)"
+      },
+      {
+        "item": {
+          "en": "Maple Leaf Prime Chicken Legs Up To"
+        },
+        "price": "$13.00 (1.4kg)"
+      },
+      {
+        "item": {
+          "en": "Pc World Of Flavours Pork Roast"
+        },
+        "price": "$14.00 (900g)"
+      },
+      {
+        "item": {
+          "en": "Cup Noodles"
+        },
+        "price": "$0.88 (75g)"
+      },
+      {
+        "item": {
+          "en": "Kosa Rice Flour"
+        },
+        "price": "$0.88 (400g)"
+      },
+      {
+        "item": {
+          "en": "Carrots"
+        },
+        "price": "98¢/lb"
+      },
+      {
+        "item": {
+          "en": "Nestl Chocolate Bars"
+        },
+        "price": "$1.00 (33-60g)"
       },
       {
         "item": {
           "en": "Sweet Potatoes"
         },
-        "price": "97¢/lb"
+        "price": "$1.49/lb"
       },
       {
         "item": {
-          "en": "Daikon"
+          "en": "Coca-cola"
         },
-        "price": "99¢/lb"
+        "price": "$1.69 (2L)"
       },
       {
         "item": {
-          "en": "No Name Gravy Mixes"
+          "en": "Cucumbers"
         },
-        "price": "$1.00 (25g)"
+        "price": "$1.79"
       },
       {
         "item": {
-          "en": "Suraj Beans Chickpeas Lentils"
+          "en": "Coconut Milk"
         },
-        "price": "$1.29 (540mL)"
+        "price": "$1.88 (400ML)"
       },
       {
         "item": {
-          "en": "Campbell S Condensed Soup"
+          "en": "Blackberries"
         },
-        "price": "$1.39 (284mL)"
-      },
-      {
-        "item": {
-          "en": "Red Mangoes"
-        },
-        "price": "$1.49"
-      },
-      {
-        "item": {
-          "en": "Swanson Pot Pie"
-        },
-        "price": "$1.50 (200g)"
-      },
-      {
-        "item": {
-          "en": "Bingo Mad Angles Chips"
-        },
-        "price": "$1.50 (140g)"
+        "price": "$1.97"
       }
     ],
     "foodbasics": [
@@ -963,12 +964,6 @@
       },
       {
         "item": {
-          "en": "Idahoan Mashed Potato Mix"
-        },
-        "price": "$1.49/ea"
-      },
-      {
-        "item": {
           "en": "Pringles Potato Chips"
         },
         "price": "$2.79/ea"
@@ -999,15 +994,15 @@
       },
       {
         "item": {
-          "en": "Mutti Tomato Paste"
-        },
-        "price": "$3.99/ea"
-      },
-      {
-        "item": {
           "en": "Pork Loin"
         },
         "price": "$3.99/lb"
+      },
+      {
+        "item": {
+          "en": "Mutti Tomato Paste"
+        },
+        "price": "$3.99/ea"
       },
       {
         "item": {
@@ -1029,15 +1024,15 @@
       },
       {
         "item": {
-          "en": "Romaine Hearts"
-        },
-        "price": "$4.99/ea"
-      },
-      {
-        "item": {
           "en": "Lean Ground Pork"
         },
         "price": "$4.99/lb"
+      },
+      {
+        "item": {
+          "en": "Romaine Hearts"
+        },
+        "price": "$4.99/ea"
       },
       {
         "item": {
@@ -1107,9 +1102,9 @@
       },
       {
         "item": {
-          "en": "Sweet Potatoes"
+          "en": "Selection Spices"
         },
-        "price": "$1.49/lb"
+        "price": "$1.29/ea"
       },
       {
         "item": {
@@ -1119,9 +1114,9 @@
       },
       {
         "item": {
-          "en": "Cedar Beans"
+          "en": "Sweet Potatoes"
         },
-        "price": "$1.67/ea"
+        "price": "$1.49/lb"
       },
       {
         "item": {
@@ -1134,6 +1129,12 @@
           "en": "Stove Top Stuffing Mix"
         },
         "price": "$1.79/ea"
+      },
+      {
+        "item": {
+          "en": "Divya Paratha Naan"
+        },
+        "price": "$1.99/ea"
       },
       {
         "item": {
@@ -1161,6 +1162,18 @@
       },
       {
         "item": {
+          "en": "Coca-cola"
+        },
+        "price": "$2.49/ea"
+      },
+      {
+        "item": {
+          "en": "Divya Tamarind Paste Cooking Sauce"
+        },
+        "price": "$2.49/ea"
+      },
+      {
+        "item": {
           "en": "Primo Lasagna Box"
         },
         "price": "$2.49/ea"
@@ -1168,12 +1181,6 @@
       {
         "item": {
           "en": "Selection Vinegar"
-        },
-        "price": "$2.49/ea"
-      },
-      {
-        "item": {
-          "en": "Coca-cola"
         },
         "price": "$2.49/ea"
       },
@@ -1204,12 +1211,6 @@
       {
         "item": {
           "en": "Selection Marshmallows"
-        },
-        "price": "$2.99/ea"
-      },
-      {
-        "item": {
-          "en": "Irresistibles Bread Rolls"
         },
         "price": "$2.99/ea"
       }
@@ -1522,8 +1523,8 @@
   "benchmarkPrices": {},
   "flyerPeriod": {
     "guanye": "Dec 18-25",
-    "freshco": "Dec 17-24",
-    "nofrills": "Dec 17-24",
+    "freshco": "Dec 25-31",
+    "nofrills": "Dec 25-31",
     "foodbasics": "Dec 17-25",
     "baifu": "Dec 18-25"
   },
@@ -1538,26 +1539,42 @@
         "cn": "Carrots 69¢/lb & Apples 77¢/lb"
       },
       "freshco": {
-        "en": "Stove Top Stuffing $1.29 (120g) & Fantino Mondello Deli Meats $4.49 (100-200g)",
-        "cn": "Stove Top Stuffing $1.29 (120g) & Fantino Mondello Deli Meats $4.49 (100-200g)"
+        "en": "Schneiders Bacon $3.99 (375g) & Piller S Deli Meats $2.99 (125-175g)",
+        "cn": "Schneiders培根 $3.99 (375g) & Piller S Deli Meats $2.99 (125-175g)"
       },
       "foodbasics": {
         "en": "Shrimp $4.98/ea & Green Cabbage 99¢/lb",
         "cn": "虾 $4.98/ea & 圆白菜 99¢/lb"
       },
       "nofrills": {
-        "en": "Olymel Smart Natural Deli Sliced Meat $4.00 (150g, member) & Green Cabbage 49¢/lb",
-        "cn": "Olymel Smart Natural Deli Sliced Meat $4.00 (150g, member) & 圆白菜 49¢/lb"
+        "en": "Goldfish Crackers $2.00 (167-227G, member) & Ground Beef $8.88 (2x450g, member)",
+        "cn": "Goldfish Crackers $2.00 (167-227G, member) & 免治牛肉 $8.88 (2x450g, member)"
       }
     },
     "deepestDiscounts": [
       {
         "store": "freshco",
         "item": {
-          "en": "Stove Top Stuffing",
-          "cn": "Stove Top Stuffing"
+          "en": "Schneiders Bacon",
+          "cn": "Schneiders培根"
         },
-        "discountPct": 48
+        "discountPct": 58
+      },
+      {
+        "store": "freshco",
+        "item": {
+          "en": "Piller S Deli Meats",
+          "cn": "Piller S Deli Meats"
+        },
+        "discountPct": 50
+      },
+      {
+        "store": "freshco",
+        "item": {
+          "en": "Dr Oetker Ristorante Casa Di Mama Pizza Giuseppe Deluxe Fingers",
+          "cn": "Dr Oetker Ristorante Casa Di Mama Pizza Giuseppe Deluxe Fingers"
+        },
+        "discountPct": 46
       },
       {
         "store": "foodbasics",
@@ -1570,26 +1587,42 @@
       {
         "store": "freshco",
         "item": {
-          "en": "Fantino Mondello Deli Meats",
-          "cn": "Fantino Mondello Deli Meats"
+          "en": "Butter",
+          "cn": "牛油"
         },
-        "discountPct": 44
+        "discountPct": 43
       },
       {
         "store": "freshco",
         "item": {
-          "en": "Swiss Chalet Sauces Franco American Gravy",
-          "cn": "Swiss Chalet Sauces Franco American Gravy"
+          "en": "Mccain Tast Ez",
+          "cn": "Mccain Tast Ez"
         },
-        "discountPct": 44
+        "discountPct": 43
       },
       {
         "store": "freshco",
         "item": {
-          "en": "Castello Blue Cheese Gorgonzola Tre Stelle Ricotta",
-          "cn": "Castello Blue Cheese Gorgonzola Tre Stelle Ricotta"
+          "en": "Dempster S White Whole Wheat Bread Vachon Snack Cakes Hostess Craze Snack Cakes",
+          "cn": "Dempster S White Whole Wheat Bread Vachon Snack Cakes Hostess Craze Snack Cakes"
         },
-        "discountPct": 41
+        "discountPct": 40
+      },
+      {
+        "store": "freshco",
+        "item": {
+          "en": "Pork Back Ribs",
+          "cn": "猪肉排"
+        },
+        "discountPct": 40
+      },
+      {
+        "store": "freshco",
+        "item": {
+          "en": "Fruitopia Minute Maid Drinks",
+          "cn": "Fruitopia Minute Maid Drinks"
+        },
+        "discountPct": 39
       },
       {
         "store": "freshco",
@@ -1598,38 +1631,6 @@
           "cn": "Oliya Pure Sunflower Oil"
         },
         "discountPct": 38
-      },
-      {
-        "store": "freshco",
-        "item": {
-          "en": "Tomatoes",
-          "cn": "西红柿"
-        },
-        "discountPct": 38
-      },
-      {
-        "store": "freshco",
-        "item": {
-          "en": "Green Giant Vegetables Valley Selections Vegetables",
-          "cn": "Green Giant Vegetables Valley Selections Vegetables"
-        },
-        "discountPct": 38
-      },
-      {
-        "store": "freshco",
-        "item": {
-          "en": "Lindt Excellence Chocolate Bars",
-          "cn": "Lindt Excellence Chocolate Bars"
-        },
-        "discountPct": 38
-      },
-      {
-        "store": "freshco",
-        "item": {
-          "en": "Dare Breton Vinta Crackers Veggie Crisps Boulangerie Grissol Melba Toast Canap Baguettes",
-          "cn": "Dare Breton Vinta Crackers Veggie Crisps Boulangerie Grissol Melba Toast Canap Baguettes"
-        },
-        "discountPct": 34
       }
     ],
     "categoryWinners": {
@@ -1642,12 +1643,12 @@
         "cn": "Snakehead Fish $1.99/lb（百福）"
       },
       "produce": {
-        "en": "Green Cabbage 49¢/lb (No Frills)",
-        "cn": "圆白菜 49¢/lb（No Frills）"
+        "en": "Green Cabbage 99¢/lb (Food Basics)",
+        "cn": "圆白菜 99¢/lb（Food Basics）"
       },
       "staples": {
-        "en": "Sing Bridge Brand Rock Sugar $0.99/ea (First Choice)",
-        "cn": "Sing Bridge Brand Rock Sugar $0.99/ea（冠业）"
+        "en": "Kosa Rice Flour $0.88 (400g) (No Frills)",
+        "cn": "Kosa Rice Flour $0.88 (400g)（No Frills）"
       }
     },
     "cheapestStoreSummary": {
@@ -1660,28 +1661,28 @@
         "cn": "百福 — Snakehead Fish $1.99/lb、White Eel $10.99/lb、Shrimp $19.99/lb"
       },
       "overallCheapestProduce": {
-        "en": "No Frills — Green Cabbage 49¢/lb, Napa Taiwanese Cabbage 99¢/lb, Ginger $1.99/lb",
-        "cn": "No Frills — 圆白菜 49¢/lb、Napa Taiwanese Cabbage 99¢/lb、生姜 $1.99/lb"
+        "en": "Food Basics — Green Cabbage 99¢/lb",
+        "cn": "Food Basics — 圆白菜 99¢/lb"
       },
       "overallCheapestStaples": {
-        "en": "First Choice — Sing Bridge Brand Rock Sugar $0.99/ea, Y Y Rice Flour Glutinous Rice Flour $1.00/ea, 2% Milk $1.48",
-        "cn": "冠业 — Sing Bridge Brand Rock Sugar $0.99/ea、Y Y Rice Flour Glutinous Rice Flour $1.00/ea、2% Milk $1.48"
+        "en": "No Frills — Kosa Rice Flour $0.88 (400g), Nestl Chocolate Bars $1.00 (33-60g), Coca-cola $1.69 (2L)",
+        "cn": "No Frills — Kosa Rice Flour $0.88 (400g)、Nestl Chocolate Bars $1.00 (33-60g)、可口可乐 $1.69 (2L)"
       }
     },
     "benchmarksComparison": {
       "grape": {
-        "en": "Food Basics $2.44/lb",
-        "cn": "Food Basics $2.44/lb"
+        "en": "Food Basics $2.44/lb (No Frills $3.99/lb)",
+        "cn": "Food Basics $2.44/lb（No Frills $3.99/lb）"
       },
       "orange": {
-        "en": "Food Basics $1.99/lb",
-        "cn": "Food Basics $1.99/lb"
+        "en": "FreshCo 88¢/lb (Food Basics $1.99/lb)",
+        "cn": "FreshCo 88¢/lb（Food Basics $1.99/lb）"
       },
       "salmon": {
-        "en": "No Frills $8.88/lb (Food Basics $8.98/lb)",
-        "cn": "No Frills $8.88/lb（Food Basics $8.98/lb）"
+        "en": "Food Basics $8.98/lb",
+        "cn": "Food Basics $8.98/lb"
       }
     }
   },
-  "generatedAt": "2026-12-24"
+  "generatedAt": "2026-12-25"
 }
