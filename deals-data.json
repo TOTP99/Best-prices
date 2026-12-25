@@ -921,12 +921,6 @@
       },
       {
         "item": {
-          "en": "Tomatoes"
-        },
-        "price": "$1.68/ea"
-      },
-      {
-        "item": {
           "en": "Oranges"
         },
         "price": "$1.99/lb"
@@ -942,6 +936,12 @@
           "en": "Eggs"
         },
         "price": "$2.98/ea"
+      },
+      {
+        "item": {
+          "en": "Tomatoes"
+        },
+        "price": "$3.99"
       },
       {
         "item": {
@@ -970,12 +970,6 @@
       },
       {
         "item": {
-          "en": "Lay S Potato Chips"
-        },
-        "price": "$2.98/ea"
-      },
-      {
-        "item": {
           "en": "Avocado"
         },
         "price": "$2.98/ea"
@@ -994,15 +988,15 @@
       },
       {
         "item": {
-          "en": "Pork Loin"
-        },
-        "price": "$3.99/lb"
-      },
-      {
-        "item": {
           "en": "Mutti Tomato Paste"
         },
         "price": "$3.99/ea"
+      },
+      {
+        "item": {
+          "en": "Pork Loin"
+        },
+        "price": "$3.99/lb"
       },
       {
         "item": {
@@ -1012,21 +1006,15 @@
       },
       {
         "item": {
-          "en": "Mutti Tomato Passata"
-        },
-        "price": "$4.49/ea"
-      },
-      {
-        "item": {
           "en": "Tuna"
         },
         "price": "$4.49/ea"
       },
       {
         "item": {
-          "en": "Lean Ground Pork"
+          "en": "Mutti Tomato Passata"
         },
-        "price": "$4.99/lb"
+        "price": "$4.49/ea"
       },
       {
         "item": {
@@ -1036,15 +1024,21 @@
       },
       {
         "item": {
-          "en": "Authentic Pork Sausages"
+          "en": "Lean Ground Pork"
         },
-        "price": "$5.99/ea"
+        "price": "$4.99/lb"
       },
       {
         "item": {
           "en": "Ham"
         },
         "price": "$5.99/lb"
+      },
+      {
+        "item": {
+          "en": "Authentic Pork Sausages"
+        },
+        "price": "$5.99/ea"
       },
       {
         "item": {
@@ -1102,9 +1096,9 @@
       },
       {
         "item": {
-          "en": "Selection Spices"
+          "en": "Sweet Potatoes"
         },
-        "price": "$1.29/ea"
+        "price": "$1.49/lb"
       },
       {
         "item": {
@@ -1114,9 +1108,9 @@
       },
       {
         "item": {
-          "en": "Sweet Potatoes"
+          "en": "Cedar Beans"
         },
-        "price": "$1.49/lb"
+        "price": "$1.67/ea"
       },
       {
         "item": {
@@ -1132,13 +1126,13 @@
       },
       {
         "item": {
-          "en": "Divya Paratha Naan"
+          "en": "Juice"
         },
         "price": "$1.99/ea"
       },
       {
         "item": {
-          "en": "Juice"
+          "en": "Divya Paratha Naan"
         },
         "price": "$1.99/ea"
       },
@@ -1156,18 +1150,6 @@
       },
       {
         "item": {
-          "en": "Bauducco Mini Panettone"
-        },
-        "price": "$2.29/ea"
-      },
-      {
-        "item": {
-          "en": "Coca-cola"
-        },
-        "price": "$2.49/ea"
-      },
-      {
-        "item": {
           "en": "Divya Tamarind Paste Cooking Sauce"
         },
         "price": "$2.49/ea"
@@ -1180,7 +1162,7 @@
       },
       {
         "item": {
-          "en": "Selection Vinegar"
+          "en": "Coca-cola"
         },
         "price": "$2.49/ea"
       },
@@ -1204,13 +1186,31 @@
       },
       {
         "item": {
-          "en": "Selection Water Enhancer"
+          "en": "Irresistibles Bread Rolls"
+        },
+        "price": "$2.99/ea"
+      },
+      {
+        "item": {
+          "en": "Cranberries"
         },
         "price": "$2.99/ea"
       },
       {
         "item": {
           "en": "Selection Marshmallows"
+        },
+        "price": "$2.99/ea"
+      },
+      {
+        "item": {
+          "en": "Life Smart Naturalia Tortilla Chips"
+        },
+        "price": "$2.99/ea"
+      },
+      {
+        "item": {
+          "en": "Potatoes"
         },
         "price": "$2.99/ea"
       }
