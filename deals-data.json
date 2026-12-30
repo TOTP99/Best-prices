@@ -1274,12 +1274,6 @@
       },
       {
         "item": {
-          "en": "Yogurt"
-        },
-        "price": "$0.99/ea"
-      },
-      {
-        "item": {
           "en": "Taro"
         },
         "price": "99¢/lb"
@@ -1287,6 +1281,12 @@
       {
         "item": {
           "en": "Rock Sugar Sheets"
+        },
+        "price": "$0.99/ea"
+      },
+      {
+        "item": {
+          "en": "Yogurt"
         },
         "price": "$0.99/ea"
       },
@@ -1340,15 +1340,15 @@
       },
       {
         "item": {
-          "en": "King Oyster Mushrooms"
-        },
-        "price": "$1.29/ea"
-      },
-      {
-        "item": {
           "en": "Bok Choy"
         },
         "price": "$1.29/lb"
+      },
+      {
+        "item": {
+          "en": "King Oyster Mushrooms"
+        },
+        "price": "$1.29/ea"
       },
       {
         "item": {
@@ -1466,25 +1466,19 @@
       },
       {
         "item": {
-          "en": "Shell On Oysters"
-        },
-        "price": "$2.99/ea"
-      },
-      {
-        "item": {
           "en": "Lamb Tripe"
         },
         "price": "$2.99/lb"
       },
       {
         "item": {
-          "en": "Searay Fish Tofu"
+          "en": "Shell On Oysters"
         },
         "price": "$2.99/ea"
       },
       {
         "item": {
-          "en": "Black Sesame Balls"
+          "en": "Searay Fish Tofu"
         },
         "price": "$2.99/ea"
       },
@@ -1497,6 +1491,12 @@
       {
         "item": {
           "en": "Five Spice Beancurd"
+        },
+        "price": "$2.99/ea"
+      },
+      {
+        "item": {
+          "en": "Black Sesame Balls"
         },
         "price": "$2.99/ea"
       },
