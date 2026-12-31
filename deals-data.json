@@ -423,15 +423,15 @@
       },
       {
         "item": {
-          "en": "Campbell S Ready To Serve Soup"
-        },
-        "price": "$2.49 (515mL)"
-      },
-      {
-        "item": {
           "en": "Pepperidge Farm Goldfish Crackers Goldfish Grahams"
         },
         "price": "$2.49 (167-227g)"
+      },
+      {
+        "item": {
+          "en": "Campbell S Ready To Serve Soup"
+        },
+        "price": "$2.49 (515mL)"
       },
       {
         "item": {
@@ -691,6 +691,12 @@
       },
       {
         "item": {
+          "en": "Pringles Party Stack Potato Chips"
+        },
+        "price": "$2.50 (188G)"
+      },
+      {
+        "item": {
           "en": "Lay S Potato Chips"
         },
         "price": "$2.75 (177-235g)"
@@ -817,9 +823,21 @@
       },
       {
         "item": {
+          "en": "No Name Thin Crust Pizza Garlic Fingers"
+        },
+        "price": "$3.50 (295-411G)"
+      },
+      {
+        "item": {
           "en": "Ocean Pier Snow Crab Cheese Bites"
         },
         "price": "$4.00 (144G)"
+      },
+      {
+        "item": {
+          "en": "Miss Vickie S Kettle Cooked Potato Chips"
+        },
+        "price": "$4.29 (200G)"
       },
       {
         "item": {
@@ -835,9 +853,21 @@
       },
       {
         "item": {
+          "en": "Mastro Genoa Salami Pc Feta Pc Double Cream Brie Bella Casara Burrata Chicken Strips Bites"
+        },
+        "price": "$10.00 (600G)"
+      },
+      {
+        "item": {
           "en": "Maple Leaf Prime Chicken Legs Up To"
         },
         "price": "$13.00 (1.4kg)"
+      },
+      {
+        "item": {
+          "en": "Pc World Of Flavours Pork Roast"
+        },
+        "price": "$14.00 (900g)"
       },
       {
         "item": {
@@ -847,15 +877,15 @@
       },
       {
         "item": {
-          "en": "Kosa Rice Flour"
-        },
-        "price": "$0.88 (400g)"
-      },
-      {
-        "item": {
           "en": "Cup Noodles"
         },
         "price": "$0.88 (75g)"
+      },
+      {
+        "item": {
+          "en": "Kosa Rice Flour"
+        },
+        "price": "$0.88 (400g)"
       },
       {
         "item": {
@@ -880,36 +910,6 @@
           "en": "Potatoes"
         },
         "price": "$1.00 (132G)"
-      },
-      {
-        "item": {
-          "en": "Grace Fritter Dough Mixes"
-        },
-        "price": "$1.25 (270G)"
-      },
-      {
-        "item": {
-          "en": "Golden Happiness Specialty Buns"
-        },
-        "price": "$1.28 (100g)"
-      },
-      {
-        "item": {
-          "en": "Sweet Potatoes"
-        },
-        "price": "$1.49/lb"
-      },
-      {
-        "item": {
-          "en": "Pc Soft Drinks"
-        },
-        "price": "$1.59 (2L)"
-      },
-      {
-        "item": {
-          "en": "Coca-cola"
-        },
-        "price": "$1.69 (2L)"
       }
     ],
     "foodbasics": [
@@ -946,12 +946,6 @@
       },
       {
         "item": {
-          "en": "Selection Potato Chips"
-        },
-        "price": "$1.49/ea"
-      },
-      {
-        "item": {
           "en": "Sweet Potato"
         },
         "price": "$1.49/lb"
@@ -961,12 +955,6 @@
           "en": "Spinach"
         },
         "price": "$1.99/ea"
-      },
-      {
-        "item": {
-          "en": "Pringles Potato Chips"
-        },
-        "price": "$2.79/ea"
       },
       {
         "item": {
@@ -982,15 +970,15 @@
       },
       {
         "item": {
-          "en": "Basa Fillets"
-        },
-        "price": "$3.49/ea"
-      },
-      {
-        "item": {
           "en": "Chicken Drumsticks"
         },
         "price": "$3.49/lb"
+      },
+      {
+        "item": {
+          "en": "Basa Fillets"
+        },
+        "price": "$3.49/ea"
       },
       {
         "item": {
@@ -1015,12 +1003,6 @@
           "en": "Avocado"
         },
         "price": "$3.99/ea"
-      },
-      {
-        "item": {
-          "en": "Pork Rack Ribs Vacuum Pack"
-        },
-        "price": "$4.99/lb"
       },
       {
         "item": {
@@ -1078,25 +1060,13 @@
       },
       {
         "item": {
-          "en": "Wong Wing Asian Style Entr Es"
-        },
-        "price": "$5.99/ea"
-      },
-      {
-        "item": {
-          "en": "Bakery White Sourdough Baguette"
+          "en": "Selection Jelly Powder"
         },
         "price": "99¢/ea"
       },
       {
         "item": {
           "en": "Nestl Mars Candy Bars"
-        },
-        "price": "99¢/ea"
-      },
-      {
-        "item": {
-          "en": "Selection Jelly Powder"
         },
         "price": "99¢/ea"
       },
@@ -1144,12 +1114,6 @@
       },
       {
         "item": {
-          "en": "Selection Pasta"
-        },
-        "price": "$1.97/ea"
-      },
-      {
-        "item": {
           "en": "Mccain French Fries Bagel Bites"
         },
         "price": "$1.98/ea"
@@ -1157,6 +1121,18 @@
       {
         "item": {
           "en": "2% Milk"
+        },
+        "price": "$1.99/ea"
+      },
+      {
+        "item": {
+          "en": "Irresistible Chips"
+        },
+        "price": "$1.99/ea"
+      },
+      {
+        "item": {
+          "en": "Knorr Sidekicks"
         },
         "price": "$1.99/ea"
       },
@@ -1198,6 +1174,12 @@
       },
       {
         "item": {
+          "en": "Catelli Protein Pasta"
+        },
+        "price": "$2.97/ea"
+      },
+      {
+        "item": {
           "en": "Villaggio Bread"
         },
         "price": "$2.98/ea"
@@ -1210,7 +1192,25 @@
       },
       {
         "item": {
+          "en": "Green Giant Vegetables"
+        },
+        "price": "$2.99/ea"
+      },
+      {
+        "item": {
           "en": "Christie Oreo Chips Ahoy Cookies"
+        },
+        "price": "$2.99/ea"
+      },
+      {
+        "item": {
+          "en": "Selection Marshmallows"
+        },
+        "price": "$2.99/ea"
+      },
+      {
+        "item": {
+          "en": "Potatoes"
         },
         "price": "$2.99/ea"
       }
@@ -1543,8 +1543,8 @@
         "cn": "Schneiders培根 $3.99 (375g) & Piller S Deli Meats $2.99 (125-175g)"
       },
       "foodbasics": {
-        "en": "Shrimp $4.98/ea & Bakery White Sourdough Baguette 99¢/ea",
-        "cn": "虾 $4.98/ea & Bakery White Sourdough Baguette 99¢/ea"
+        "en": "Shrimp $4.98/ea & Selection Jelly Powder 99¢/ea",
+        "cn": "虾 $4.98/ea & Selection Jelly Powder 99¢/ea"
       },
       "nofrills": {
         "en": "Ground Beef $8.88 (2x450g, member) & Eggs $6.98 (member)",
@@ -1665,8 +1665,8 @@
         "cn": "冠业 — Korean Cabbage 49¢/lb、Winter Melon 79¢/lb、Taro 99¢/lb"
       },
       "overallCheapestStaples": {
-        "en": "No Frills — Kosa Rice Flour $0.88 (400g), Nestl Chocolate Bars $1.00 (33-60g), Coca-cola $1.69 (2L)",
-        "cn": "No Frills — Kosa Rice Flour $0.88 (400g)、Nestl Chocolate Bars $1.00 (33-60g)、可口可乐 $1.69 (2L)"
+        "en": "No Frills — Kosa Rice Flour $0.88 (400g), Nestl Chocolate Bars $1.00 (33-60g), Jasmine Rice $12.88 (8KG, member)",
+        "cn": "No Frills — Kosa Rice Flour $0.88 (400g)、Nestl Chocolate Bars $1.00 (33-60g)、茉莉香米 $12.88 (8KG, member)"
       }
     },
     "benchmarksComparison": {
@@ -1680,5 +1680,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-30"
+  "generatedAt": "2026-12-31"
 }
