@@ -327,6 +327,45 @@ def period_str(vf, vt):
     return f"{m1} {d1}-{d2}" if m1 == m2 else f"{m1} {d1}-{m2} {d2}"
 
 
+MONTHS = {m: i + 1 for i, m in enumerate(
+    ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
+     "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"])}
+
+
+def parse_period(s, today):
+    """'Dec 25-31' / 'Dec 25-Jan 1' -> (start, end) date, or None.
+
+    flyerPeriod 没存年份，按 today 推：先假设起始日在 today 所在年，
+    若整段都落在 today 半年多以前/以后，再整体挪一年（跨年周用）。"""
+    m = re.match(r"^(\w{3})\s+(\d{1,2})-(?:(\w{3})\s+)?(\d{1,2})$",
+                 (s or "").strip())
+    if not m or m.group(1) not in MONTHS:
+        return None
+    m1, d1 = MONTHS[m.group(1)], int(m.group(2))
+    m2 = MONTHS[m.group(3)] if m.group(3) in MONTHS else m1
+    d2 = int(m.group(4))
+    for year in (today.year, today.year - 1, today.year + 1):
+        try:
+            start = datetime.date(year, m1, d1)
+            end = datetime.date(year + (1 if m2 < m1 else 0), m2, d2)
+        except ValueError:
+            continue
+        if abs((end - today).days) <= 183:
+            return start, end
+    return None
+
+
+def stale_stores(old, target, today):
+    """target 里 flyerPeriod 没覆盖 today 的店（解析不了也算过期，宁可多抓）。"""
+    periods = old.get("flyerPeriod", {})
+    stale = []
+    for sid in target:
+        p = parse_period(periods.get(sid, ""), today)
+        if not p or not (p[0] <= today <= p[1]):
+            stale.append(sid)
+    return stale
+
+
 # ---------------- analysis ----------------
 
 def build_analysis(all_picked):
@@ -416,6 +455,11 @@ def main():
     ap.add_argument("--only", default=os.environ.get("DEALS_ONLY_STORES", ""),
                     help="comma-separated store ids to update (default: all). "
                          "Others keep existing data.")
+    ap.add_argument("--skip-if-fresh", action="store_true",
+                    help="exit 0 without fetching if every target store's "
+                         "flyerPeriod already covers today (Toronto). "
+                         "For the daily retry cron: stale stores get "
+                         "refetched every day until the new flyer lands.")
     args = ap.parse_args()
     only = [s.strip() for s in args.only.split(",") if s.strip()]
     unknown = [s for s in only if s not in STORE_IDS]
@@ -424,8 +468,24 @@ def main():
         return 2
     target = only or STORE_IDS
 
-    today = datetime.date.today().isoformat()
+    try:
+        from zoneinfo import ZoneInfo
+        today_d = datetime.datetime.now(ZoneInfo("America/Toronto")).date()
+    except Exception:
+        today_d = datetime.date.today()
+    today = today_d.isoformat()
     log(f"run date: {today}; stores: {', '.join(target)}")
+
+    if args.skip_if_fresh:
+        old = json.load(open(DATA_FILE, encoding="utf-8"))
+        stale = stale_stores(old, target, today_d)
+        if not stale:
+            log("all target stores already cover today — skipping fetch")
+            return 0
+        log("stale stores (flyerPeriod not covering today): "
+            + ", ".join(f"{s}={old.get('flyerPeriod', {}).get(s)}"
+                        for s in stale)
+            + " — refetching")
     os.makedirs(BACKUP_DIR, exist_ok=True)
     glossary = load_glossary(GLOSSARY_FILE)
     log(f"glossary: {len(glossary)} entries")
