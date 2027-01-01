@@ -5,6 +5,9 @@ on:
     # 每周四 12:00 UTC = 美东夏令时上午 8 点（冬令时上午 7 点）
     # 西超传单周期 周四–周三，周四早上新传单已出
     - cron: '0 12 * * 4'
+    # 每天补抓：节假日传单错位时周四抓到的还是旧期，之后每天重试，
+    # 直到三店 flyerPeriod 都覆盖当天（--skip-if-fresh 自动停，平时秒退）
+    - cron: '0 12 * * *'
   # 允许在 Actions 页面手动点 Run workflow 立即跑一次
   workflow_dispatch:
 
@@ -31,7 +34,9 @@ jobs:
           DEALS_DATA_FILE=$GITHUB_WORKSPACE/deals-data.json \
           GLOSSARY_FILE=$GITHUB_WORKSPACE/items.js \
           BACKUP_DIR=$RUNNER_TEMP/deals-backups \
-          python3 updater/build.py --only freshco,foodbasics,nofrills
+          EXTRA=""
+          if [ "${{ github.event_name }}" = "schedule" ]; then EXTRA="--skip-if-fresh"; fi
+          python3 updater/build.py --only freshco,foodbasics,nofrills $EXTRA
 
       - name: upload run log
         if: always()
